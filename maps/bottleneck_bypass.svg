@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_orange" class="space room" data-label="Orange Room" data-aliases="orange room" x="40" y="70" width="140" height="100" rx="12" ry="12" />
+    <rect id="room_teal" class="space room" data-label="Teal Room" data-aliases="teal room" x="40" y="240" width="140" height="100" rx="12" ry="12" />
+    <rect id="room_violet" class="space room" data-label="Violet Room" data-aliases="violet room" x="40" y="420" width="140" height="100" rx="12" ry="12" />
+    <rect id="hub_left" class="space hallway" data-label="Left Hub" data-aliases="left hub" x="180" y="150" width="120" height="280" rx="12" ry="12" />
+    <rect id="shortcut_hall" class="space hallway" data-label="Shortcut Hall" data-aliases="shortcut hall" x="300" y="140" width="110" height="110" rx="12" ry="12" />
+    <rect id="bypass_lower_a" class="space hallway" data-label="Bypass A" data-aliases="bypass a" x="300" y="300" width="110" height="120" rx="12" ry="12" />
+    <rect id="bypass_lower_b" class="space hallway" data-label="Bypass B" data-aliases="bypass b" x="410" y="300" width="110" height="120" rx="12" ry="12" />
+    <rect id="lobby_gate" class="space hallway" data-label="Exit Lobby" data-aliases="exit lobby" x="410" y="180" width="110" height="120" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="520" y="210" width="170" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_orange_hub" class="door normal" data-label="Orange Door" data-aliases="orange door" x1="155" y1="160" x2="205" y2="160" />
+    <line id="edge_teal_hub" class="door normal" data-label="Teal Door" data-aliases="teal door" x1="180" y1="265" x2="180" y2="315" />
+    <line id="edge_violet_hub" class="door normal" data-label="Violet Door" data-aliases="violet door" x1="155" y1="425" x2="205" y2="425" />
+    <line id="edge_hub_shortcut" class="door normal" data-label="Hub Shortcut Door" data-aliases="hub shortcut door" x1="300" y1="182" x2="300" y2="205" />
+    <line id="edge_shortcut_lobby" class="door normal" data-label="Shortcut Lobby Door" data-aliases="shortcut lobby door" x1="410" y1="200" x2="410" y2="222" />
+    <line id="edge_hub_bypass" class="door normal" data-label="Hub Bypass Door" data-aliases="hub bypass door" x1="300" y1="340" x2="300" y2="392" />
+    <line id="edge_bypass_chain" class="door normal" data-label="Bypass Chain Door" data-aliases="bypass chain door" x1="410" y1="340" x2="410" y2="392" />
+    <line id="edge_bypass_lobby" class="door normal" data-label="Bypass Lobby Door" data-aliases="bypass lobby door" x1="442" y1="300" x2="486" y2="300" />
+    <line id="edge_lobby_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="520" y1="230" x2="520" y2="290" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Bottleneck Bypass</text>
+    <text class="hint" x="40" y="50">Shortest path competes with a wider detour under congestion</text>
+    <text class="space-label" x="110" y="120">Orange Room</text>
+    <text class="space-label" x="110" y="290">Teal Room</text>
+    <text class="space-label" x="110" y="470">Violet Room</text>
+    <text class="space-label" x="240" y="290">Left Hub</text>
+    <text class="space-label" x="355" y="195">Shortcut Hall</text>
+    <text class="space-label" x="355" y="360">Bypass A</text>
+    <text class="space-label" x="465" y="360">Bypass B</text>
+    <text class="space-label" x="465" y="240">Exit Lobby</text>
+    <text class="space-label" x="605" y="270">Evacuation Point</text>
+  </g>
+</svg>

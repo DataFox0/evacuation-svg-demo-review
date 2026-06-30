@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "cross_hub",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/cross_hub.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "cross_hub",
+      "name": "Cross Hub",
+      "description": "Several rooms converge into a cross-shaped central hub before egress.",
+      "examples": [
+        {
+          "label": "Block North Hub Door",
+          "command": "block north hub door"
+        },
+        {
+          "label": "Slow West Hub Door",
+          "command": "slow west hub door"
+        },
+        {
+          "label": "Spawn 3 in Archive",
+          "command": "spawn 3 room_archive"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_north",
+      "label": "North Room",
+      "aliases": [
+        "room_north",
+        "room north",
+        "North Room",
+        "north room",
+        "NORTH房间"
+      ],
+      "type": "ROOM",
+      "capacity": 15,
+      "boundary": [
+        [
+          230,
+          50
+        ],
+        [
+          400,
+          50
+        ],
+        [
+          400,
+          170
+        ],
+        [
+          230,
+          170
+        ]
+      ],
+      "pos": [
+        315,
+        110
+      ]
+    },
+    {
+      "id": "room_west",
+      "label": "West Room",
+      "aliases": [
+        "room_west",
+        "room west",
+        "West Room",
+        "west room",
+        "WEST房间"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          40,
+          220
+        ],
+        [
+          190,
+          220
+        ],
+        [
+          190,
+          340
+        ],
+        [
+          40,
+          340
+        ]
+      ],
+      "pos": [
+        115,
+        280
+      ]
+    },
+    {
+      "id": "room_archive",
+      "label": "Archive",
+      "aliases": [
+        "room_archive",
+        "room archive",
+        "Archive",
+        "archive",
+        "archive room",
+        "ARCHIVE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          40,
+          360
+        ],
+        [
+          190,
+          360
+        ],
+        [
+          190,
+          480
+        ],
+        [
+          40,
+          480
+        ]
+      ],
+      "pos": [
+        115,
+        420
+      ]
+    },
+    {
+      "id": "room_south",
+      "label": "South Room",
+      "aliases": [
+        "room_south",
+        "room south",
+        "South Room",
+        "south room",
+        "SOUTH房间"
+      ],
+      "type": "ROOM",
+      "capacity": 15,
+      "boundary": [
+        [
+          230,
+          430
+        ],
+        [
+          400,
+          430
+        ],
+        [
+          400,
+          550
+        ],
+        [
+          230,
+          550
+        ]
+      ],
+      "pos": [
+        315,
+        490
+      ]
+    },
+    {
+      "id": "hub_center",
+      "label": "Central Hub",
+      "aliases": [
+        "hub_center",
+        "hub center",
+        "Central Hub",
+        "central hub",
+        "hallway",
+        "corridor",
+        "走廊",
+        "hub"
+      ],
+      "type": "HALLWAY",
+      "capacity": 39,
+      "boundary": [
+        [
+          190,
+          170
+        ],
+        [
+          400,
+          170
+        ],
+        [
+          400,
+          430
+        ],
+        [
+          190,
+          430
+        ]
+      ],
+      "pos": [
+        295,
+        300
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 15,
+      "boundary": [
+        [
+          400,
+          250
+        ],
+        [
+          580,
+          250
+        ],
+        [
+          580,
+          370
+        ],
+        [
+          400,
+          370
+        ]
+      ],
+      "pos": [
+        490,
+        310
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_north_hub",
+      "label": "North Hub Door",
+      "aliases": [
+        "edge_north_hub",
+        "edge north hub",
+        "North Hub Door",
+        "north hub door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_north",
+      "target": "hub_center",
+      "base_weight": 191.05,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        310,
+        170
+      ],
+      "door_points": [
+        [
+          280,
+          170
+        ],
+        [
+          340,
+          170
+        ]
+      ]
+    },
+    {
+      "id": "edge_west_hub",
+      "label": "West Hub Door",
+      "aliases": [
+        "edge_west_hub",
+        "edge west hub",
+        "West Hub Door",
+        "west hub door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_west",
+      "target": "hub_center",
+      "base_weight": 181.11,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 70,
+      "portal_pos": [
+        190,
+        285
+      ],
+      "door_points": [
+        [
+          190,
+          250
+        ],
+        [
+          190,
+          320
+        ]
+      ]
+    },
+    {
+      "id": "edge_archive_hub",
+      "label": "Archive Hub Door",
+      "aliases": [
+        "edge_archive_hub",
+        "edge archive hub",
+        "Archive Hub Door",
+        "archive hub door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_archive",
+      "target": "hub_center",
+      "base_weight": 216.33,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        190,
+        402.5
+      ],
+      "door_points": [
+        [
+          190,
+          385
+        ],
+        [
+          190,
+          420
+        ]
+      ]
+    },
+    {
+      "id": "edge_south_hub",
+      "label": "South Hub Door",
+      "aliases": [
+        "edge_south_hub",
+        "edge south hub",
+        "South Hub Door",
+        "south hub door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_south",
+      "target": "hub_center",
+      "base_weight": 191.05,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        310,
+        430
+      ],
+      "door_points": [
+        [
+          280,
+          430
+        ],
+        [
+          340,
+          430
+        ]
+      ]
+    },
+    {
+      "id": "edge_hub_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_hub_exit",
+        "edge hub exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "hub_center",
+      "target": "exit_east",
+      "base_weight": 195.26,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 70,
+      "portal_pos": [
+        400,
+        310
+      ],
+      "door_points": [
+        [
+          400,
+          275
+        ],
+        [
+          400,
+          345
+        ]
+      ]
+    }
+  ]
+}

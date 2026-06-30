@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "accepted": 8,
+    "rejected": 2,
+    "mapsAvailable": 9
+  },
+  "cases": [
+    {
+      "text": "block north hub door",
+      "expected": "UPDATE_STATUS",
+      "targetId": "edge_north_hub",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "slow west hub door",
+      "expected": "UPDATE_STATUS",
+      "targetId": "edge_west_hub",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "open north hub door",
+      "expected": "UPDATE_STATUS",
+      "targetId": "edge_north_hub",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "spawn 3 archive",
+      "expected": "SPAWN_AGENTS",
+      "targetId": "room_archive",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "spawn 4 lab",
+      "expected": "SPAWN_AGENTS",
+      "targetId": "room_lab",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "pause",
+      "expected": "SYSTEM_CTRL",
+      "targetId": "GLOBAL",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "resume",
+      "expected": "SYSTEM_CTRL",
+      "targetId": "GLOBAL",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "reset",
+      "expected": "SYSTEM_CTRL",
+      "targetId": "GLOBAL",
+      "ok": true,
+      "mode": "accepted"
+    },
+    {
+      "text": "block moon gate",
+      "expected": "reject",
+      "targetId": "-",
+      "ok": true,
+      "mode": "rejected",
+      "message": "未识别目标，请写 b door / c door / exit。"
+    },
+    {
+      "text": "block door",
+      "expected": "reject",
+      "targetId": "-",
+      "ok": true,
+      "mode": "rejected",
+      "message": "Ambiguous target: please specify a door label or id, for example 'block north hub door'."
+    }
+  ]
+}

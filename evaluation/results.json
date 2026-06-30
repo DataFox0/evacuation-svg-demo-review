@@ -1,0 +1,6176 @@
+{
+  "generatedAt": "2026-06-30T08:52:33.264Z",
+  "dt": 0.05,
+  "seeds": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10"
+  ],
+  "catalog": [
+    {
+      "id": "three_room_spine",
+      "name": "Three-Room Spine",
+      "description": "Three rooms connect to one main corridor and a single evacuation point.",
+      "svgPath": "/maps/three_room_spine.svg",
+      "graphPath": "/assets/three_room_spine.json",
+      "examples": [
+        {
+          "label": "Block Door B",
+          "command": "block door b"
+        },
+        {
+          "label": "Slow Door C",
+          "command": "slow door c"
+        },
+        {
+          "label": "Spawn 4 in Room A",
+          "command": "spawn 4 room_a"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "double_corridor_merge",
+      "name": "Double Corridor Merge",
+      "description": "Upper and lower corridors merge into one middle zone before the exit.",
+      "svgPath": "/maps/double_corridor_merge.svg",
+      "graphPath": "/assets/double_corridor_merge.json",
+      "examples": [
+        {
+          "label": "Block Upper Merge Door",
+          "command": "block upper merge door"
+        },
+        {
+          "label": "Slow Lower Merge Door",
+          "command": "slow lower merge door"
+        },
+        {
+          "label": "Spawn 5 in Alpha",
+          "command": "spawn 5 room_alpha"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "cross_hub",
+      "name": "Cross Hub",
+      "description": "Several rooms converge into a cross-shaped central hub before egress.",
+      "svgPath": "/maps/cross_hub.svg",
+      "graphPath": "/assets/cross_hub.json",
+      "examples": [
+        {
+          "label": "Block North Hub Door",
+          "command": "block north hub door"
+        },
+        {
+          "label": "Slow West Hub Door",
+          "command": "slow west hub door"
+        },
+        {
+          "label": "Spawn 3 in Archive",
+          "command": "spawn 3 room_archive"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "bottleneck_bypass",
+      "name": "Bottleneck Bypass",
+      "description": "The shortest route is narrower; under heavy flow, agents shift to a longer but wider bypass.",
+      "svgPath": "/maps/bottleneck_bypass.svg",
+      "graphPath": "/assets/bottleneck_bypass.json",
+      "examples": [
+        {
+          "label": "Increase Congestion",
+          "command": "spawn 8 room_orange"
+        },
+        {
+          "label": "Block Shortcut Lobby Door",
+          "command": "block shortcut lobby door"
+        },
+        {
+          "label": "Slow Exit Door",
+          "command": "slow exit door"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "zigzag_escape",
+      "name": "Zigzag Escape",
+      "description": "A zigzag corridor requires repeated portal turns before agents can evacuate.",
+      "svgPath": "/maps/zigzag_escape.svg",
+      "graphPath": "/assets/zigzag_escape.json",
+      "examples": [
+        {
+          "label": "Block Middle Connector",
+          "command": "block middle connector door"
+        },
+        {
+          "label": "Slow Red Room Door",
+          "command": "slow red room door"
+        },
+        {
+          "label": "Spawn 4 in Green",
+          "command": "spawn 4 room_green"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "atrium_ring",
+      "name": "Atrium Ring",
+      "description": "Three corridor bands compete between a narrow center cut and two wider ring detours.",
+      "svgPath": "/maps/atrium_ring.svg",
+      "graphPath": "/assets/atrium_ring.json",
+      "examples": [
+        {
+          "label": "Block Center Cut",
+          "command": "block center cut door"
+        },
+        {
+          "label": "Slow North Ring",
+          "command": "slow north ring door"
+        },
+        {
+          "label": "Spawn West",
+          "command": "spawn 4 room_mid"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "braided_detour",
+      "name": "Braided Detour",
+      "description": "Upper and lower lanes can cross through a central braid before the final gate.",
+      "svgPath": "/maps/braided_detour.svg",
+      "graphPath": "/assets/braided_detour.json",
+      "examples": [
+        {
+          "label": "Block Upper Lane",
+          "command": "block upper lane door"
+        },
+        {
+          "label": "Slow Center Gate",
+          "command": "slow center gate door"
+        },
+        {
+          "label": "Spawn Cyan",
+          "command": "spawn 3 room_cyan"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "asymmetric_cascade",
+      "name": "Asymmetric Cascade",
+      "description": "An irregular network with a narrow center pinch, an upper gallery, and a longer lower service bypass.",
+      "svgPath": "/maps/asymmetric_cascade.svg",
+      "graphPath": "/assets/asymmetric_cascade.json",
+      "examples": [
+        {
+          "label": "Block Center Pinch",
+          "command": "block center pinch door"
+        },
+        {
+          "label": "Slow Loading Link",
+          "command": "slow loading atrium door"
+        },
+        {
+          "label": "Spawn Ops",
+          "command": "spawn 4 room_ops"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ]
+    },
+    {
+      "id": "manual_office",
+      "name": "Manual Office",
+      "description": "A hand-authored office layout used to test the same standardized SVG contract outside the generator.",
+      "svgPath": "/maps/manual_office.svg",
+      "graphPath": "/assets/manual_office.json",
+      "examples": [
+        {
+          "label": "Block Main Exit Door",
+          "command": "block main exit door"
+        },
+        {
+          "label": "Slow East Link Door",
+          "command": "slow east link door"
+        },
+        {
+          "label": "Spawn 4 in Lab",
+          "command": "spawn 4 lab"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "authored": "manual"
+    }
+  ],
+  "mapSet": [
+    {
+      "id": "three_room_spine",
+      "name": "Three-Room Spine",
+      "input": "Generated",
+      "agents": 15,
+      "doors": 4,
+      "characteristic": "Linear room-to-corridor evacuation"
+    },
+    {
+      "id": "double_corridor_merge",
+      "name": "Double Corridor Merge",
+      "input": "Generated",
+      "agents": 15,
+      "doors": 6,
+      "characteristic": "Two corridors merging before exit"
+    },
+    {
+      "id": "cross_hub",
+      "name": "Cross Hub",
+      "input": "Generated",
+      "agents": 24,
+      "doors": 5,
+      "characteristic": "Several rooms converging into a hub"
+    },
+    {
+      "id": "bottleneck_bypass",
+      "name": "Bottleneck Bypass",
+      "input": "Generated",
+      "agents": 30,
+      "doors": 9,
+      "characteristic": "Narrow shortcut and wider bypass"
+    },
+    {
+      "id": "zigzag_escape",
+      "name": "Zigzag Escape",
+      "input": "Generated",
+      "agents": 15,
+      "doors": 6,
+      "characteristic": "Repeated portal turns"
+    },
+    {
+      "id": "atrium_ring",
+      "name": "Atrium Ring",
+      "input": "Generated",
+      "agents": 24,
+      "doors": 11,
+      "characteristic": "Ring routes around center cut"
+    },
+    {
+      "id": "braided_detour",
+      "name": "Braided Detour",
+      "input": "Generated",
+      "agents": 24,
+      "doors": 14,
+      "characteristic": "Upper and lower lanes with braid"
+    },
+    {
+      "id": "asymmetric_cascade",
+      "name": "Asymmetric Cascade",
+      "input": "Generated",
+      "agents": 36,
+      "doors": 16,
+      "characteristic": "Irregular topology with center pinch"
+    },
+    {
+      "id": "manual_office",
+      "name": "Manual Office",
+      "input": "Manual",
+      "agents": 20,
+      "doors": 7,
+      "characteristic": "Hand-authored office layout"
+    }
+  ],
+  "baselineRuns": {
+    "three_room_spine": [
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.65,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.38,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 213,
+        "wallClockMs": 5.302,
+        "wallClockMsPerSimSec": 0.498,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.22,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 200,
+        "wallClockMs": 5.016,
+        "wallClockMsPerSimSec": 0.502,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.2,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.65,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 204,
+        "wallClockMs": 5.572,
+        "wallClockMsPerSimSec": 0.546,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.15,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.44,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 203,
+        "wallClockMs": 4.855,
+        "wallClockMsPerSimSec": 0.478,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.25,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.5,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 205,
+        "wallClockMs": 5.168,
+        "wallClockMsPerSimSec": 0.504,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.5,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.23,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 210,
+        "wallClockMs": 5.385,
+        "wallClockMsPerSimSec": 0.513,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 9.4,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.43,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 188,
+        "wallClockMs": 4.469,
+        "wallClockMsPerSimSec": 0.475,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.25,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.39,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 205,
+        "wallClockMs": 5.128,
+        "wallClockMsPerSimSec": 0.5,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 9.95,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.38,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 199,
+        "wallClockMs": 4.835,
+        "wallClockMsPerSimSec": 0.486,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "three_room_spine",
+        "name": "Three-Room Spine",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.15,
+        "peakEdgeRatio": 3.75,
+        "peakNodeRatio": 1.1,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 30,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 203,
+        "wallClockMs": 4.827,
+        "wallClockMsPerSimSec": 0.476,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "double_corridor_merge": [
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.55,
+        "peakEdgeRatio": 3.33,
+        "peakNodeRatio": 1.21,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 231,
+        "wallClockMs": 6.951,
+        "wallClockMsPerSimSec": 0.602,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12,
+        "peakEdgeRatio": 3.33,
+        "peakNodeRatio": 1.25,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 240,
+        "wallClockMs": 7.206,
+        "wallClockMsPerSimSec": 0.6,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.1,
+        "peakEdgeRatio": 3.59,
+        "peakNodeRatio": 1.23,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 242,
+        "wallClockMs": 7.094,
+        "wallClockMsPerSimSec": 0.586,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.05,
+        "peakEdgeRatio": 3.5,
+        "peakNodeRatio": 1.32,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 241,
+        "wallClockMs": 7.358,
+        "wallClockMsPerSimSec": 0.611,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.85,
+        "peakEdgeRatio": 3.5,
+        "peakNodeRatio": 1.44,
+        "peakQueueCount": 14,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 257,
+        "wallClockMs": 7.709,
+        "wallClockMsPerSimSec": 0.6,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.45,
+        "peakEdgeRatio": 3.33,
+        "peakNodeRatio": 1.32,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 249,
+        "wallClockMs": 7.115,
+        "wallClockMsPerSimSec": 0.571,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.5,
+        "peakEdgeRatio": 3.33,
+        "peakNodeRatio": 1.19,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 230,
+        "wallClockMs": 6.664,
+        "wallClockMsPerSimSec": 0.58,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.1,
+        "peakEdgeRatio": 3.5,
+        "peakNodeRatio": 1.54,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 242,
+        "wallClockMs": 7.395,
+        "wallClockMsPerSimSec": 0.611,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.85,
+        "peakEdgeRatio": 3.34,
+        "peakNodeRatio": 1.28,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 237,
+        "wallClockMs": 6.876,
+        "wallClockMsPerSimSec": 0.58,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "double_corridor_merge",
+        "name": "Double Corridor Merge",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.85,
+        "peakEdgeRatio": 3.33,
+        "peakNodeRatio": 1.15,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 237,
+        "wallClockMs": 6.809,
+        "wallClockMsPerSimSec": 0.575,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "cross_hub": [
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.45,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.38,
+        "peakQueueCount": 19,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 229,
+        "wallClockMs": 11.52,
+        "wallClockMsPerSimSec": 1.006,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.7,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.42,
+        "peakQueueCount": 20,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 234,
+        "wallClockMs": 10.856,
+        "wallClockMsPerSimSec": 0.928,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.35,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.31,
+        "peakQueueCount": 20,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 227,
+        "wallClockMs": 10.396,
+        "wallClockMsPerSimSec": 0.916,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.85,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.53,
+        "peakQueueCount": 19,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 237,
+        "wallClockMs": 11.043,
+        "wallClockMsPerSimSec": 0.932,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.25,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.53,
+        "peakQueueCount": 19,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 225,
+        "wallClockMs": 10.404,
+        "wallClockMsPerSimSec": 0.925,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.45,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.31,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 229,
+        "wallClockMs": 10.221,
+        "wallClockMsPerSimSec": 0.893,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.15,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.42,
+        "peakQueueCount": 19,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 223,
+        "wallClockMs": 10.161,
+        "wallClockMsPerSimSec": 0.911,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.55,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.2,
+        "peakQueueCount": 17,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 231,
+        "wallClockMs": 9.959,
+        "wallClockMsPerSimSec": 0.862,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.5,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.43,
+        "peakQueueCount": 19,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 230,
+        "wallClockMs": 10.412,
+        "wallClockMsPerSimSec": 0.905,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "cross_hub",
+        "name": "Cross Hub",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.6,
+        "peakEdgeRatio": 6,
+        "peakNodeRatio": 2.42,
+        "peakQueueCount": 21,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 48,
+        "avgReroutesPerAgent": 2,
+        "simulationSteps": 232,
+        "wallClockMs": 11.127,
+        "wallClockMsPerSimSec": 0.959,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "bottleneck_bypass": [
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 38.15,
+        "peakEdgeRatio": 24,
+        "peakNodeRatio": 2.09,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 300,
+        "avgReroutesPerAgent": 10,
+        "simulationSteps": 763,
+        "wallClockMs": 54.293,
+        "wallClockMsPerSimSec": 1.423,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Shortcut": 12,
+          "Bypass": 18
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 34.5,
+        "peakEdgeRatio": 21,
+        "peakNodeRatio": 2.14,
+        "peakQueueCount": 15,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 278,
+        "avgReroutesPerAgent": 9.27,
+        "simulationSteps": 690,
+        "wallClockMs": 49.044,
+        "wallClockMsPerSimSec": 1.422,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 18,
+          "Shortcut": 12
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 38.85,
+        "peakEdgeRatio": 21,
+        "peakNodeRatio": 2.16,
+        "peakQueueCount": 15,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 299,
+        "avgReroutesPerAgent": 9.97,
+        "simulationSteps": 777,
+        "wallClockMs": 55.639,
+        "wallClockMsPerSimSec": 1.432,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 21,
+          "Shortcut": 9
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 38.55,
+        "peakEdgeRatio": 28,
+        "peakNodeRatio": 2.17,
+        "peakQueueCount": 18,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 327,
+        "avgReroutesPerAgent": 10.9,
+        "simulationSteps": 771,
+        "wallClockMs": 54.693,
+        "wallClockMsPerSimSec": 1.419,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 22,
+          "Shortcut": 8
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 35.7,
+        "peakEdgeRatio": 22,
+        "peakNodeRatio": 2.17,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 287,
+        "avgReroutesPerAgent": 9.57,
+        "simulationSteps": 714,
+        "wallClockMs": 50.301,
+        "wallClockMsPerSimSec": 1.409,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 16,
+          "Shortcut": 14
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 35.2,
+        "peakEdgeRatio": 25,
+        "peakNodeRatio": 2.11,
+        "peakQueueCount": 15,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 278,
+        "avgReroutesPerAgent": 9.27,
+        "simulationSteps": 704,
+        "wallClockMs": 50.605,
+        "wallClockMsPerSimSec": 1.438,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 12,
+          "Shortcut": 18
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 35.2,
+        "peakEdgeRatio": 22,
+        "peakNodeRatio": 2.19,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 289,
+        "avgReroutesPerAgent": 9.63,
+        "simulationSteps": 704,
+        "wallClockMs": 50.659,
+        "wallClockMsPerSimSec": 1.439,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 18,
+          "Shortcut": 12
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 42.85,
+        "peakEdgeRatio": 20,
+        "peakNodeRatio": 2.17,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 331,
+        "avgReroutesPerAgent": 11.03,
+        "simulationSteps": 857,
+        "wallClockMs": 55.989,
+        "wallClockMsPerSimSec": 1.307,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Bypass": 24,
+          "Shortcut": 6
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 99.25,
+        "peakEdgeRatio": 22,
+        "peakNodeRatio": 2.17,
+        "peakQueueCount": 15,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 638,
+        "avgReroutesPerAgent": 21.27,
+        "simulationSteps": 1985,
+        "wallClockMs": 97.907,
+        "wallClockMsPerSimSec": 0.986,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Shortcut": 10,
+          "Bypass": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "bottleneck_bypass",
+        "name": "Bottleneck Bypass",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 30,
+        "evacuated": 30,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 33,
+        "peakEdgeRatio": 20,
+        "peakNodeRatio": 2.1,
+        "peakQueueCount": 16,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 260,
+        "avgReroutesPerAgent": 8.67,
+        "simulationSteps": 660,
+        "wallClockMs": 44.123,
+        "wallClockMsPerSimSec": 1.337,
+        "initialRouteMix": {
+          "Shortcut": 30
+        },
+        "routeMixAtTwoSeconds": {
+          "Shortcut": 9,
+          "Bypass": 21
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "zigzag_escape": [
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 13.1,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.21,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 262,
+        "wallClockMs": 7.917,
+        "wallClockMsPerSimSec": 0.604,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.7,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.43,
+        "peakQueueCount": 13,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 254,
+        "wallClockMs": 7.681,
+        "wallClockMsPerSimSec": 0.605,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.6,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.29,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 252,
+        "wallClockMs": 7.353,
+        "wallClockMsPerSimSec": 0.584,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.9,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.22,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 258,
+        "wallClockMs": 8.514,
+        "wallClockMsPerSimSec": 0.66,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.85,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.23,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 257,
+        "wallClockMs": 7.954,
+        "wallClockMsPerSimSec": 0.619,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.7,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.22,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 254,
+        "wallClockMs": 7.891,
+        "wallClockMsPerSimSec": 0.621,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.8,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.43,
+        "peakQueueCount": 13,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 256,
+        "wallClockMs": 10.279,
+        "wallClockMsPerSimSec": 0.803,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.4,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.1,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 248,
+        "wallClockMs": 7.594,
+        "wallClockMsPerSimSec": 0.612,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.05,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.21,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 241,
+        "wallClockMs": 7.13,
+        "wallClockMsPerSimSec": 0.592,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "zigzag_escape",
+        "name": "Zigzag Escape",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 15,
+        "evacuated": 15,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 12.85,
+        "peakEdgeRatio": 5,
+        "peakNodeRatio": 1.1,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 45,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 257,
+        "wallClockMs": 7.583,
+        "wallClockMsPerSimSec": 0.59,
+        "initialRouteMix": {
+          "Other": 15
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 15
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "atrium_ring": [
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 28.25,
+        "peakEdgeRatio": 14.9,
+        "peakNodeRatio": 1.77,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 167,
+        "avgReroutesPerAgent": 6.96,
+        "simulationSteps": 565,
+        "wallClockMs": 29.863,
+        "wallClockMsPerSimSec": 1.057,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 26,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 1.33,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 168,
+        "avgReroutesPerAgent": 7,
+        "simulationSteps": 520,
+        "wallClockMs": 28.745,
+        "wallClockMsPerSimSec": 1.106,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 25.95,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 2.04,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 167,
+        "avgReroutesPerAgent": 6.96,
+        "simulationSteps": 519,
+        "wallClockMs": 29.369,
+        "wallClockMsPerSimSec": 1.132,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 26.85,
+        "peakEdgeRatio": 16.2,
+        "peakNodeRatio": 1.57,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 169,
+        "avgReroutesPerAgent": 7.04,
+        "simulationSteps": 537,
+        "wallClockMs": 29.195,
+        "wallClockMsPerSimSec": 1.087,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 32.45,
+        "peakEdgeRatio": 14.9,
+        "peakNodeRatio": 1.34,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 195,
+        "avgReroutesPerAgent": 8.13,
+        "simulationSteps": 649,
+        "wallClockMs": 35.991,
+        "wallClockMsPerSimSec": 1.109,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 25.5,
+        "peakEdgeRatio": 16.2,
+        "peakNodeRatio": 1.49,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 170,
+        "avgReroutesPerAgent": 7.08,
+        "simulationSteps": 510,
+        "wallClockMs": 29.679,
+        "wallClockMsPerSimSec": 1.164,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 24.4,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 1.53,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 155,
+        "avgReroutesPerAgent": 6.46,
+        "simulationSteps": 488,
+        "wallClockMs": 26.104,
+        "wallClockMsPerSimSec": 1.07,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 23.9,
+        "peakEdgeRatio": 14.9,
+        "peakNodeRatio": 1.77,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 159,
+        "avgReroutesPerAgent": 6.63,
+        "simulationSteps": 478,
+        "wallClockMs": 26.49,
+        "wallClockMsPerSimSec": 1.108,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 25.3,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 1.58,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 166,
+        "avgReroutesPerAgent": 6.92,
+        "simulationSteps": 506,
+        "wallClockMs": 28.222,
+        "wallClockMsPerSimSec": 1.116,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "atrium_ring",
+        "name": "Atrium Ring",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 25.45,
+        "peakEdgeRatio": 16.2,
+        "peakNodeRatio": 1.6,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 166,
+        "avgReroutesPerAgent": 6.92,
+        "simulationSteps": 509,
+        "wallClockMs": 28.709,
+        "wallClockMsPerSimSec": 1.128,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "braided_detour": [
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 37.55,
+        "peakEdgeRatio": 9.4,
+        "peakNodeRatio": 1.38,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 195,
+        "avgReroutesPerAgent": 8.13,
+        "simulationSteps": 751,
+        "wallClockMs": 43.384,
+        "wallClockMsPerSimSec": 1.155,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 27.8,
+        "peakEdgeRatio": 10.38,
+        "peakNodeRatio": 1.51,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 159,
+        "avgReroutesPerAgent": 6.63,
+        "simulationSteps": 556,
+        "wallClockMs": 30.69,
+        "wallClockMsPerSimSec": 1.104,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 39.15,
+        "peakEdgeRatio": 8.75,
+        "peakNodeRatio": 1.39,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 193,
+        "avgReroutesPerAgent": 8.04,
+        "simulationSteps": 783,
+        "wallClockMs": 43.303,
+        "wallClockMsPerSimSec": 1.106,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 33.25,
+        "peakEdgeRatio": 9.07,
+        "peakNodeRatio": 1.35,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 166,
+        "avgReroutesPerAgent": 6.92,
+        "simulationSteps": 665,
+        "wallClockMs": 35.533,
+        "wallClockMsPerSimSec": 1.069,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 29.85,
+        "peakEdgeRatio": 9.72,
+        "peakNodeRatio": 1.42,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 169,
+        "avgReroutesPerAgent": 7.04,
+        "simulationSteps": 597,
+        "wallClockMs": 32.776,
+        "wallClockMsPerSimSec": 1.098,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 29.35,
+        "peakEdgeRatio": 9.08,
+        "peakNodeRatio": 1.33,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 163,
+        "avgReroutesPerAgent": 6.79,
+        "simulationSteps": 587,
+        "wallClockMs": 30.537,
+        "wallClockMsPerSimSec": 1.04,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 27.25,
+        "peakEdgeRatio": 9.08,
+        "peakNodeRatio": 1.35,
+        "peakQueueCount": 7,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 165,
+        "avgReroutesPerAgent": 6.88,
+        "simulationSteps": 545,
+        "wallClockMs": 30.329,
+        "wallClockMsPerSimSec": 1.113,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 46.5,
+        "peakEdgeRatio": 9.72,
+        "peakNodeRatio": 1.47,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 200,
+        "avgReroutesPerAgent": 8.33,
+        "simulationSteps": 930,
+        "wallClockMs": 50.695,
+        "wallClockMsPerSimSec": 1.09,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 27.7,
+        "peakEdgeRatio": 10.05,
+        "peakNodeRatio": 1.47,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 165,
+        "avgReroutesPerAgent": 6.88,
+        "simulationSteps": 554,
+        "wallClockMs": 31.378,
+        "wallClockMsPerSimSec": 1.133,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "braided_detour",
+        "name": "Braided Detour",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 24,
+        "evacuated": 24,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 35.95,
+        "peakEdgeRatio": 9.4,
+        "peakNodeRatio": 1.38,
+        "peakQueueCount": 7,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 189,
+        "avgReroutesPerAgent": 7.88,
+        "simulationSteps": 719,
+        "wallClockMs": 40.301,
+        "wallClockMsPerSimSec": 1.121,
+        "initialRouteMix": {
+          "Other": 24
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 24
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "asymmetric_cascade": [
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 24.25,
+        "peakEdgeRatio": 16.2,
+        "peakNodeRatio": 1.8,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 221,
+        "avgReroutesPerAgent": 6.14,
+        "simulationSteps": 485,
+        "wallClockMs": 38.683,
+        "wallClockMsPerSimSec": 1.595,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 16,
+          "Center Pinch": 12,
+          "Other": 2,
+          "Lower Service": 6
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 30.2,
+        "peakEdgeRatio": 17.5,
+        "peakNodeRatio": 1.93,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 252,
+        "avgReroutesPerAgent": 7,
+        "simulationSteps": 604,
+        "wallClockMs": 48.253,
+        "wallClockMsPerSimSec": 1.598,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 12,
+          "Center Pinch": 14,
+          "Other": 5,
+          "Lower Service": 5
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 24.9,
+        "peakEdgeRatio": 14.9,
+        "peakNodeRatio": 1.87,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 227,
+        "avgReroutesPerAgent": 6.31,
+        "simulationSteps": 498,
+        "wallClockMs": 39.895,
+        "wallClockMsPerSimSec": 1.602,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 18,
+          "Center Pinch": 10,
+          "Other": 2,
+          "Lower Service": 6
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 30.1,
+        "peakEdgeRatio": 16.85,
+        "peakNodeRatio": 1.87,
+        "peakQueueCount": 12,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 242,
+        "avgReroutesPerAgent": 6.72,
+        "simulationSteps": 602,
+        "wallClockMs": 45.368,
+        "wallClockMsPerSimSec": 1.507,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 14,
+          "Center Pinch": 13,
+          "Other": 5,
+          "Lower Service": 4
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 31.6,
+        "peakEdgeRatio": 16.2,
+        "peakNodeRatio": 1.8,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 242,
+        "avgReroutesPerAgent": 6.72,
+        "simulationSteps": 632,
+        "wallClockMs": 46.361,
+        "wallClockMsPerSimSec": 1.467,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 16,
+          "Center Pinch": 12,
+          "Other": 1,
+          "Lower Service": 7
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 26.1,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 2.3,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 209,
+        "avgReroutesPerAgent": 5.81,
+        "simulationSteps": 522,
+        "wallClockMs": 42.69,
+        "wallClockMsPerSimSec": 1.636,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 17,
+          "Center Pinch": 11,
+          "Other": 2,
+          "Lower Service": 6
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 31.7,
+        "peakEdgeRatio": 18.15,
+        "peakNodeRatio": 2,
+        "peakQueueCount": 10,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 247,
+        "avgReroutesPerAgent": 6.86,
+        "simulationSteps": 634,
+        "wallClockMs": 46.517,
+        "wallClockMsPerSimSec": 1.467,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 11,
+          "Center Pinch": 15,
+          "Other": 6,
+          "Lower Service": 4
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 24.55,
+        "peakEdgeRatio": 15.55,
+        "peakNodeRatio": 2.08,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 209,
+        "avgReroutesPerAgent": 5.81,
+        "simulationSteps": 491,
+        "wallClockMs": 40.213,
+        "wallClockMsPerSimSec": 1.638,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 15,
+          "Center Pinch": 11,
+          "Other": 3,
+          "Lower Service": 7
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 25.45,
+        "peakEdgeRatio": 18.15,
+        "peakNodeRatio": 2,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 216,
+        "avgReroutesPerAgent": 6,
+        "simulationSteps": 509,
+        "wallClockMs": 40.557,
+        "wallClockMsPerSimSec": 1.594,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 13,
+          "Center Pinch": 15,
+          "Other": 2,
+          "Lower Service": 6
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "asymmetric_cascade",
+        "name": "Asymmetric Cascade",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 36,
+        "evacuated": 36,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 29.75,
+        "peakEdgeRatio": 17.5,
+        "peakNodeRatio": 1.93,
+        "peakQueueCount": 11,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 254,
+        "avgReroutesPerAgent": 7.06,
+        "simulationSteps": 595,
+        "wallClockMs": 47.146,
+        "wallClockMsPerSimSec": 1.585,
+        "initialRouteMix": {
+          "Center Pinch": 24,
+          "Upper Gallery": 5,
+          "Lower Service": 7
+        },
+        "routeMixAtTwoSeconds": {
+          "Upper Gallery": 15,
+          "Center Pinch": 14,
+          "Lower Service": 5,
+          "Other": 2
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ],
+    "manual_office": [
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s01",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.05,
+        "peakEdgeRatio": 4.28,
+        "peakNodeRatio": 1.47,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 62,
+        "avgReroutesPerAgent": 3.1,
+        "simulationSteps": 221,
+        "wallClockMs": 8.175,
+        "wallClockMsPerSimSec": 0.74,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s02",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.4,
+        "peakEdgeRatio": 4.28,
+        "peakNodeRatio": 1.29,
+        "peakQueueCount": 6,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 62,
+        "avgReroutesPerAgent": 3.1,
+        "simulationSteps": 228,
+        "wallClockMs": 7.796,
+        "wallClockMsPerSimSec": 0.684,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s03",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.95,
+        "peakEdgeRatio": 4.72,
+        "peakNodeRatio": 1.52,
+        "peakQueueCount": 6,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 58,
+        "avgReroutesPerAgent": 2.9,
+        "simulationSteps": 219,
+        "wallClockMs": 8.099,
+        "wallClockMsPerSimSec": 0.74,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s04",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.1,
+        "peakEdgeRatio": 4.5,
+        "peakNodeRatio": 1.6,
+        "peakQueueCount": 6,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 62,
+        "avgReroutesPerAgent": 3.1,
+        "simulationSteps": 222,
+        "wallClockMs": 7.887,
+        "wallClockMsPerSimSec": 0.711,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s05",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 10.95,
+        "peakEdgeRatio": 4.5,
+        "peakNodeRatio": 1.52,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 60,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 219,
+        "wallClockMs": 7.765,
+        "wallClockMsPerSimSec": 0.709,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s06",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.5,
+        "peakEdgeRatio": 4.28,
+        "peakNodeRatio": 1.32,
+        "peakQueueCount": 6,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 60,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 230,
+        "wallClockMs": 7.768,
+        "wallClockMsPerSimSec": 0.676,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s07",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.25,
+        "peakEdgeRatio": 4.33,
+        "peakNodeRatio": 1.32,
+        "peakQueueCount": 7,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 65,
+        "avgReroutesPerAgent": 3.25,
+        "simulationSteps": 225,
+        "wallClockMs": 7.959,
+        "wallClockMsPerSimSec": 0.707,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s08",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 14.55,
+        "peakEdgeRatio": 4.67,
+        "peakNodeRatio": 1.24,
+        "peakQueueCount": 9,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 71,
+        "avgReroutesPerAgent": 3.55,
+        "simulationSteps": 291,
+        "wallClockMs": 9.707,
+        "wallClockMsPerSimSec": 0.667,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s09",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.7,
+        "peakEdgeRatio": 4.72,
+        "peakNodeRatio": 1.62,
+        "peakQueueCount": 8,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 60,
+        "avgReroutesPerAgent": 3,
+        "simulationSteps": 234,
+        "wallClockMs": 8.236,
+        "wallClockMsPerSimSec": 0.704,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      },
+      {
+        "entryId": "manual_office",
+        "name": "Manual Office",
+        "strategy": "full_adaptive",
+        "seed": "s10",
+        "totalAgents": 20,
+        "evacuated": 20,
+        "evacuatedAll": true,
+        "evacuationTimeSec": 11.05,
+        "peakEdgeRatio": 4.28,
+        "peakNodeRatio": 1.62,
+        "peakQueueCount": 6,
+        "peakBlockedDoors": 0,
+        "totalReroutes": 61,
+        "avgReroutesPerAgent": 3.05,
+        "simulationSteps": 221,
+        "wallClockMs": 8.075,
+        "wallClockMsPerSimSec": 0.731,
+        "initialRouteMix": {
+          "Other": 20
+        },
+        "routeMixAtTwoSeconds": {
+          "Other": 20
+        },
+        "intervention": null,
+        "atSeconds": null
+      }
+    ]
+  },
+  "baselineSummary": [
+    {
+      "id": "three_room_spine",
+      "name": "Three-Room Spine",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 15,
+      "evacuationTimeSec": {
+        "mean": 10.15,
+        "std": 0.32
+      },
+      "peakQueueCount": {
+        "mean": 9.9,
+        "std": 0.94
+      },
+      "peakNodeRatio": {
+        "mean": 1.37,
+        "std": 0.15
+      },
+      "peakEdgeRatio": {
+        "mean": 3.75,
+        "std": 0
+      },
+      "totalReroutes": {
+        "mean": 30,
+        "std": 0
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 0.5,
+        "std": 0.02
+      }
+    },
+    {
+      "id": "double_corridor_merge",
+      "name": "Double Corridor Merge",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 15,
+      "evacuationTimeSec": {
+        "mean": 12.03,
+        "std": 0.38
+      },
+      "peakQueueCount": {
+        "mean": 11,
+        "std": 1.48
+      },
+      "peakNodeRatio": {
+        "mean": 1.29,
+        "std": 0.11
+      },
+      "peakEdgeRatio": {
+        "mean": 3.41,
+        "std": 0.1
+      },
+      "totalReroutes": {
+        "mean": 45,
+        "std": 0
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 0.59,
+        "std": 0.01
+      }
+    },
+    {
+      "id": "cross_hub",
+      "name": "Cross Hub",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 24,
+      "evacuationTimeSec": {
+        "mean": 11.48,
+        "std": 0.2
+      },
+      "peakQueueCount": {
+        "mean": 18.9,
+        "std": 1.37
+      },
+      "peakNodeRatio": {
+        "mean": 2.39,
+        "std": 0.1
+      },
+      "peakEdgeRatio": {
+        "mean": 6,
+        "std": 0
+      },
+      "totalReroutes": {
+        "mean": 48,
+        "std": 0
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 0.92,
+        "std": 0.04
+      }
+    },
+    {
+      "id": "bottleneck_bypass",
+      "name": "Bottleneck Bypass",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 30,
+      "evacuationTimeSec": {
+        "mean": 43.13,
+        "std": 18.9
+      },
+      "peakQueueCount": {
+        "mean": 15.8,
+        "std": 0.87
+      },
+      "peakNodeRatio": {
+        "mean": 2.15,
+        "std": 0.03
+      },
+      "peakEdgeRatio": {
+        "mean": 22.5,
+        "std": 2.38
+      },
+      "totalReroutes": {
+        "mean": 328.7,
+        "std": 105.15
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 1.36,
+        "std": 0.13
+      }
+    },
+    {
+      "id": "zigzag_escape",
+      "name": "Zigzag Escape",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 15,
+      "evacuationTimeSec": {
+        "mean": 12.69,
+        "std": 0.28
+      },
+      "peakQueueCount": {
+        "mean": 11.7,
+        "std": 0.78
+      },
+      "peakNodeRatio": {
+        "mean": 1.24,
+        "std": 0.11
+      },
+      "peakEdgeRatio": {
+        "mean": 5,
+        "std": 0
+      },
+      "totalReroutes": {
+        "mean": 45,
+        "std": 0
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 0.63,
+        "std": 0.06
+      }
+    },
+    {
+      "id": "atrium_ring",
+      "name": "Atrium Ring",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 24,
+      "evacuationTimeSec": {
+        "mean": 26.41,
+        "std": 2.32
+      },
+      "peakQueueCount": {
+        "mean": 8.3,
+        "std": 0.9
+      },
+      "peakNodeRatio": {
+        "mean": 1.6,
+        "std": 0.2
+      },
+      "peakEdgeRatio": {
+        "mean": 15.55,
+        "std": 0.5
+      },
+      "totalReroutes": {
+        "mean": 168.2,
+        "std": 9.97
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 1.11,
+        "std": 0.03
+      }
+    },
+    {
+      "id": "braided_detour",
+      "name": "Braided Detour",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 24,
+      "evacuationTimeSec": {
+        "mean": 33.43,
+        "std": 5.99
+      },
+      "peakQueueCount": {
+        "mean": 8.5,
+        "std": 1.02
+      },
+      "peakNodeRatio": {
+        "mean": 1.41,
+        "std": 0.06
+      },
+      "peakEdgeRatio": {
+        "mean": 9.46,
+        "std": 0.48
+      },
+      "totalReroutes": {
+        "mean": 176.4,
+        "std": 14.97
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 1.1,
+        "std": 0.03
+      }
+    },
+    {
+      "id": "asymmetric_cascade",
+      "name": "Asymmetric Cascade",
+      "input": "Generated",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 36,
+      "evacuationTimeSec": {
+        "mean": 27.86,
+        "std": 2.91
+      },
+      "peakQueueCount": {
+        "mean": 10,
+        "std": 1
+      },
+      "peakNodeRatio": {
+        "mean": 1.96,
+        "std": 0.14
+      },
+      "peakEdgeRatio": {
+        "mean": 16.66,
+        "std": 1.09
+      },
+      "totalReroutes": {
+        "mean": 231.9,
+        "std": 16.64
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 1.57,
+        "std": 0.06
+      }
+    },
+    {
+      "id": "manual_office",
+      "name": "Manual Office",
+      "input": "Manual",
+      "runs": 10,
+      "successRate": 1,
+      "agents": 20,
+      "evacuationTimeSec": {
+        "mean": 11.55,
+        "std": 1.03
+      },
+      "peakQueueCount": {
+        "mean": 7,
+        "std": 1.1
+      },
+      "peakNodeRatio": {
+        "mean": 1.45,
+        "std": 0.14
+      },
+      "peakEdgeRatio": {
+        "mean": 4.46,
+        "std": 0.18
+      },
+      "totalReroutes": {
+        "mean": 62.1,
+        "std": 3.45
+      },
+      "wallClockMsPerSimSec": {
+        "mean": 0.71,
+        "std": 0.02
+      }
+    }
+  ],
+  "ablationRuns": {
+    "bottleneck_bypass": {
+      "static_only": [
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s01",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.35,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.36,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 447,
+          "wallClockMs": 20.32,
+          "wallClockMsPerSimSec": 0.909,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s02",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 21.9,
+          "peakEdgeRatio": 29.35,
+          "peakNodeRatio": 2.36,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 438,
+          "wallClockMs": 19.457,
+          "wallClockMsPerSimSec": 0.888,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s03",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.55,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.32,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 451,
+          "wallClockMs": 18.045,
+          "wallClockMsPerSimSec": 0.8,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s04",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.4,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.36,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 448,
+          "wallClockMs": 19.142,
+          "wallClockMsPerSimSec": 0.855,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s05",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.75,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.32,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 455,
+          "wallClockMs": 20.74,
+          "wallClockMsPerSimSec": 0.912,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s06",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.6,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.36,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 452,
+          "wallClockMs": 18.534,
+          "wallClockMsPerSimSec": 0.82,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s07",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 21.65,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.32,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 433,
+          "wallClockMs": 17.173,
+          "wallClockMsPerSimSec": 0.793,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s08",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.4,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.32,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 448,
+          "wallClockMs": 18.125,
+          "wallClockMsPerSimSec": 0.809,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s09",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.25,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.32,
+          "peakQueueCount": 24,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 445,
+          "wallClockMs": 18.078,
+          "wallClockMsPerSimSec": 0.812,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "static_only",
+          "seed": "s10",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 23.3,
+          "peakEdgeRatio": 30,
+          "peakNodeRatio": 2.36,
+          "peakQueueCount": 25,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 466,
+          "wallClockMs": 18.657,
+          "wallClockMsPerSimSec": 0.801,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 30
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "congestion_only": [
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s01",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33,
+          "peakEdgeRatio": 20,
+          "peakNodeRatio": 2.27,
+          "peakQueueCount": 14,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 255,
+          "avgReroutesPerAgent": 8.5,
+          "simulationSteps": 660,
+          "wallClockMs": 43.615,
+          "wallClockMsPerSimSec": 1.322,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 9,
+            "Bypass": 21
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s02",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.8,
+          "peakEdgeRatio": 20,
+          "peakNodeRatio": 2.14,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 254,
+          "avgReroutesPerAgent": 8.47,
+          "simulationSteps": 636,
+          "wallClockMs": 44.623,
+          "wallClockMsPerSimSec": 1.403,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 11,
+            "Bypass": 19
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s03",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.4,
+          "peakEdgeRatio": 19.6,
+          "peakNodeRatio": 2.33,
+          "peakQueueCount": 20,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 231,
+          "avgReroutesPerAgent": 7.7,
+          "simulationSteps": 628,
+          "wallClockMs": 45.949,
+          "wallClockMsPerSimSec": 1.463,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 16,
+            "Shortcut": 14
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s04",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.75,
+          "peakEdgeRatio": 21,
+          "peakNodeRatio": 2.13,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 266,
+          "avgReroutesPerAgent": 8.87,
+          "simulationSteps": 675,
+          "wallClockMs": 47.787,
+          "wallClockMsPerSimSec": 1.416,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 18,
+            "Shortcut": 12
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s05",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.2,
+          "peakEdgeRatio": 18.95,
+          "peakNodeRatio": 2.07,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 231,
+          "avgReroutesPerAgent": 7.7,
+          "simulationSteps": 624,
+          "wallClockMs": 42.274,
+          "wallClockMsPerSimSec": 1.355,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 13,
+            "Bypass": 17
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s06",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.55,
+          "peakEdgeRatio": 20,
+          "peakNodeRatio": 2.19,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 238,
+          "avgReroutesPerAgent": 7.93,
+          "simulationSteps": 631,
+          "wallClockMs": 43.46,
+          "wallClockMsPerSimSec": 1.377,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 11,
+            "Bypass": 19
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s07",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.05,
+          "peakEdgeRatio": 18,
+          "peakNodeRatio": 2.22,
+          "peakQueueCount": 19,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 230,
+          "avgReroutesPerAgent": 7.67,
+          "simulationSteps": 661,
+          "wallClockMs": 43.455,
+          "wallClockMsPerSimSec": 1.315,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 11,
+            "Bypass": 19
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s08",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.05,
+          "peakEdgeRatio": 19.6,
+          "peakNodeRatio": 2.33,
+          "peakQueueCount": 13,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 223,
+          "avgReroutesPerAgent": 7.43,
+          "simulationSteps": 621,
+          "wallClockMs": 40.216,
+          "wallClockMsPerSimSec": 1.295,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 14,
+            "Bypass": 16
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s09",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.25,
+          "peakEdgeRatio": 21.55,
+          "peakNodeRatio": 2.11,
+          "peakQueueCount": 14,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 266,
+          "avgReroutesPerAgent": 8.87,
+          "simulationSteps": 665,
+          "wallClockMs": 42.456,
+          "wallClockMsPerSimSec": 1.277,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 17,
+            "Bypass": 13
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_only",
+          "seed": "s10",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 32.65,
+          "peakEdgeRatio": 25,
+          "peakNodeRatio": 2.19,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 264,
+          "avgReroutesPerAgent": 8.8,
+          "simulationSteps": 653,
+          "wallClockMs": 45.735,
+          "wallClockMsPerSimSec": 1.401,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 13,
+            "Bypass": 17
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "congestion_density": [
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s01",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 34.45,
+          "peakEdgeRatio": 26,
+          "peakNodeRatio": 2.03,
+          "peakQueueCount": 19,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 252,
+          "avgReroutesPerAgent": 8.4,
+          "simulationSteps": 689,
+          "wallClockMs": 47.213,
+          "wallClockMsPerSimSec": 1.37,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 16,
+            "Shortcut": 14
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s02",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 27.95,
+          "peakEdgeRatio": 22,
+          "peakNodeRatio": 1.85,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 214,
+          "avgReroutesPerAgent": 7.13,
+          "simulationSteps": 559,
+          "wallClockMs": 37.697,
+          "wallClockMsPerSimSec": 1.349,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 15,
+            "Shortcut": 15
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s03",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.9,
+          "peakEdgeRatio": 21,
+          "peakNodeRatio": 1.97,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 267,
+          "avgReroutesPerAgent": 8.9,
+          "simulationSteps": 678,
+          "wallClockMs": 44.839,
+          "wallClockMsPerSimSec": 1.323,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 20,
+            "Shortcut": 10
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s04",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 30.6,
+          "peakEdgeRatio": 19,
+          "peakNodeRatio": 1.94,
+          "peakQueueCount": 14,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 219,
+          "avgReroutesPerAgent": 7.3,
+          "simulationSteps": 612,
+          "wallClockMs": 42.309,
+          "wallClockMsPerSimSec": 1.383,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 18,
+            "Shortcut": 12
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s05",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 35.9,
+          "peakEdgeRatio": 21.55,
+          "peakNodeRatio": 2.33,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 257,
+          "avgReroutesPerAgent": 8.57,
+          "simulationSteps": 718,
+          "wallClockMs": 45.623,
+          "wallClockMsPerSimSec": 1.271,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 13,
+            "Shortcut": 17
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s06",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 35.55,
+          "peakEdgeRatio": 27,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 20,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 291,
+          "avgReroutesPerAgent": 9.7,
+          "simulationSteps": 711,
+          "wallClockMs": 49.691,
+          "wallClockMsPerSimSec": 1.398,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 19,
+            "Shortcut": 11
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s07",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.8,
+          "peakEdgeRatio": 21.55,
+          "peakNodeRatio": 1.89,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 244,
+          "avgReroutesPerAgent": 8.13,
+          "simulationSteps": 636,
+          "wallClockMs": 44.847,
+          "wallClockMsPerSimSec": 1.41,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 13,
+            "Shortcut": 17
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s08",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 28.75,
+          "peakEdgeRatio": 19,
+          "peakNodeRatio": 1.86,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 223,
+          "avgReroutesPerAgent": 7.43,
+          "simulationSteps": 575,
+          "wallClockMs": 37.876,
+          "wallClockMsPerSimSec": 1.317,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 19,
+            "Shortcut": 11
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s09",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.85,
+          "peakEdgeRatio": 19,
+          "peakNodeRatio": 1.73,
+          "peakQueueCount": 14,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 267,
+          "avgReroutesPerAgent": 8.9,
+          "simulationSteps": 677,
+          "wallClockMs": 43.402,
+          "wallClockMsPerSimSec": 1.282,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 17,
+            "Shortcut": 13
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "congestion_density",
+          "seed": "s10",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33.35,
+          "peakEdgeRatio": 25,
+          "peakNodeRatio": 1.88,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 278,
+          "avgReroutesPerAgent": 9.27,
+          "simulationSteps": 667,
+          "wallClockMs": 46.723,
+          "wallClockMsPerSimSec": 1.401,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 20,
+            "Shortcut": 10
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "full_adaptive": [
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s01",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 38.15,
+          "peakEdgeRatio": 24,
+          "peakNodeRatio": 2.09,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 300,
+          "avgReroutesPerAgent": 10,
+          "simulationSteps": 763,
+          "wallClockMs": 52.315,
+          "wallClockMsPerSimSec": 1.371,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 12,
+            "Bypass": 18
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s02",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 34.5,
+          "peakEdgeRatio": 21,
+          "peakNodeRatio": 2.14,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 278,
+          "avgReroutesPerAgent": 9.27,
+          "simulationSteps": 690,
+          "wallClockMs": 46.708,
+          "wallClockMsPerSimSec": 1.354,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 18,
+            "Shortcut": 12
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s03",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 38.85,
+          "peakEdgeRatio": 21,
+          "peakNodeRatio": 2.16,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 299,
+          "avgReroutesPerAgent": 9.97,
+          "simulationSteps": 777,
+          "wallClockMs": 52.58,
+          "wallClockMsPerSimSec": 1.353,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 21,
+            "Shortcut": 9
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s04",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 38.55,
+          "peakEdgeRatio": 28,
+          "peakNodeRatio": 2.17,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 327,
+          "avgReroutesPerAgent": 10.9,
+          "simulationSteps": 771,
+          "wallClockMs": 52.139,
+          "wallClockMsPerSimSec": 1.352,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 22,
+            "Shortcut": 8
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s05",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 35.7,
+          "peakEdgeRatio": 22,
+          "peakNodeRatio": 2.17,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 287,
+          "avgReroutesPerAgent": 9.57,
+          "simulationSteps": 714,
+          "wallClockMs": 47.487,
+          "wallClockMsPerSimSec": 1.33,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 16,
+            "Shortcut": 14
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s06",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 35.2,
+          "peakEdgeRatio": 25,
+          "peakNodeRatio": 2.11,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 278,
+          "avgReroutesPerAgent": 9.27,
+          "simulationSteps": 704,
+          "wallClockMs": 49.027,
+          "wallClockMsPerSimSec": 1.393,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 12,
+            "Shortcut": 18
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s07",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 35.2,
+          "peakEdgeRatio": 22,
+          "peakNodeRatio": 2.19,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 289,
+          "avgReroutesPerAgent": 9.63,
+          "simulationSteps": 704,
+          "wallClockMs": 47.028,
+          "wallClockMsPerSimSec": 1.336,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 18,
+            "Shortcut": 12
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s08",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 42.85,
+          "peakEdgeRatio": 20,
+          "peakNodeRatio": 2.17,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 331,
+          "avgReroutesPerAgent": 11.03,
+          "simulationSteps": 857,
+          "wallClockMs": 55.144,
+          "wallClockMsPerSimSec": 1.287,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Bypass": 24,
+            "Shortcut": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s09",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 99.25,
+          "peakEdgeRatio": 22,
+          "peakNodeRatio": 2.17,
+          "peakQueueCount": 15,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 638,
+          "avgReroutesPerAgent": 21.27,
+          "simulationSteps": 1985,
+          "wallClockMs": 93.382,
+          "wallClockMsPerSimSec": 0.941,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 10,
+            "Bypass": 20
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "bottleneck_bypass",
+          "name": "Bottleneck Bypass",
+          "strategy": "full_adaptive",
+          "seed": "s10",
+          "totalAgents": 30,
+          "evacuated": 30,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 33,
+          "peakEdgeRatio": 20,
+          "peakNodeRatio": 2.1,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 260,
+          "avgReroutesPerAgent": 8.67,
+          "simulationSteps": 660,
+          "wallClockMs": 41.905,
+          "wallClockMsPerSimSec": 1.27,
+          "initialRouteMix": {
+            "Shortcut": 30
+          },
+          "routeMixAtTwoSeconds": {
+            "Shortcut": 9,
+            "Bypass": 21
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ]
+    },
+    "asymmetric_cascade": {
+      "static_only": [
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s01",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.9,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 398,
+          "wallClockMs": 23.157,
+          "wallClockMsPerSimSec": 1.164,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 5,
+            "Upper Gallery": 3,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s02",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.2,
+          "peakEdgeRatio": 22.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 384,
+          "wallClockMs": 22.438,
+          "wallClockMsPerSimSec": 1.169,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Upper Gallery": 2,
+            "Other": 8,
+            "Lower Service": 2
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s03",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 20.55,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 411,
+          "wallClockMs": 22.746,
+          "wallClockMsPerSimSec": 1.107,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Upper Gallery": 3,
+            "Other": 6,
+            "Lower Service": 3
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s04",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.6,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 392,
+          "wallClockMs": 22.308,
+          "wallClockMsPerSimSec": 1.138,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 8,
+            "Upper Gallery": 2,
+            "Lower Service": 2
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s05",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.8,
+          "peakEdgeRatio": 23,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 16,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 396,
+          "wallClockMs": 22.61,
+          "wallClockMsPerSimSec": 1.142,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 5,
+            "Upper Gallery": 2,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s06",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.85,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.89,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 397,
+          "wallClockMs": 23.059,
+          "wallClockMsPerSimSec": 1.162,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 6,
+            "Other": 1
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s07",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 19.85,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.89,
+          "peakQueueCount": 18,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 397,
+          "wallClockMs": 22.823,
+          "wallClockMsPerSimSec": 1.15,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 9,
+            "Upper Gallery": 1,
+            "Lower Service": 2
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s08",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 20.25,
+          "peakEdgeRatio": 22.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 405,
+          "wallClockMs": 22.539,
+          "wallClockMsPerSimSec": 1.113,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Other": 4,
+            "Lower Service": 3
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s09",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 20.4,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 408,
+          "wallClockMs": 22.757,
+          "wallClockMsPerSimSec": 1.116,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 5,
+            "Upper Gallery": 3,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "static_only",
+          "seed": "s10",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 20.1,
+          "peakEdgeRatio": 23.35,
+          "peakNodeRatio": 2.83,
+          "peakQueueCount": 17,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 0,
+          "avgReroutesPerAgent": 0,
+          "simulationSteps": 402,
+          "wallClockMs": 22.461,
+          "wallClockMsPerSimSec": 1.117,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 24,
+            "Other": 5,
+            "Upper Gallery": 4,
+            "Lower Service": 3
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "congestion_only": [
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s01",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 28.85,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 247,
+          "avgReroutesPerAgent": 6.86,
+          "simulationSteps": 577,
+          "wallClockMs": 44.517,
+          "wallClockMsPerSimSec": 1.543,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 15,
+            "Upper Gallery": 12,
+            "Other": 2,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s02",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.35,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 210,
+          "avgReroutesPerAgent": 5.83,
+          "simulationSteps": 487,
+          "wallClockMs": 39.019,
+          "wallClockMsPerSimSec": 1.602,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 14,
+            "Upper Gallery": 14,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s03",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.45,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 202,
+          "avgReroutesPerAgent": 5.61,
+          "simulationSteps": 449,
+          "wallClockMs": 36.064,
+          "wallClockMsPerSimSec": 1.606,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 14,
+            "Upper Gallery": 13,
+            "Other": 3,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s04",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.35,
+          "peakEdgeRatio": 14.9,
+          "peakNodeRatio": 2.27,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 202,
+          "avgReroutesPerAgent": 5.61,
+          "simulationSteps": 447,
+          "wallClockMs": 37.149,
+          "wallClockMsPerSimSec": 1.662,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 10,
+            "Upper Gallery": 18,
+            "Other": 4,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s05",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.75,
+          "peakEdgeRatio": 16.85,
+          "peakNodeRatio": 2.34,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 216,
+          "avgReroutesPerAgent": 6,
+          "simulationSteps": 455,
+          "wallClockMs": 38.903,
+          "wallClockMsPerSimSec": 1.71,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 13,
+            "Upper Gallery": 15,
+            "Other": 3,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s06",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 26.75,
+          "peakEdgeRatio": 16.85,
+          "peakNodeRatio": 2.66,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 227,
+          "avgReroutesPerAgent": 6.31,
+          "simulationSteps": 535,
+          "wallClockMs": 42.809,
+          "wallClockMsPerSimSec": 1.6,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 13,
+            "Upper Gallery": 15,
+            "Other": 3,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s07",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 30.75,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 254,
+          "avgReroutesPerAgent": 7.06,
+          "simulationSteps": 615,
+          "wallClockMs": 47.21,
+          "wallClockMsPerSimSec": 1.535,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 13,
+            "Center Pinch": 14,
+            "Other": 3,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s08",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 26.95,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.98,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 244,
+          "avgReroutesPerAgent": 6.78,
+          "simulationSteps": 539,
+          "wallClockMs": 43.489,
+          "wallClockMsPerSimSec": 1.614,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 14,
+            "Upper Gallery": 12,
+            "Other": 3,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s09",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 25.65,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 218,
+          "avgReroutesPerAgent": 6.06,
+          "simulationSteps": 513,
+          "wallClockMs": 39.144,
+          "wallClockMsPerSimSec": 1.526,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Center Pinch": 14,
+            "Upper Gallery": 12,
+            "Other": 5,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_only",
+          "seed": "s10",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 26.35,
+          "peakEdgeRatio": 15.55,
+          "peakNodeRatio": 2.03,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 213,
+          "avgReroutesPerAgent": 5.92,
+          "simulationSteps": 527,
+          "wallClockMs": 40.279,
+          "wallClockMsPerSimSec": 1.529,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 18,
+            "Center Pinch": 11,
+            "Lower Service": 6,
+            "Other": 1
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "congestion_density": [
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s01",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.5,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2.56,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 219,
+          "avgReroutesPerAgent": 6.08,
+          "simulationSteps": 490,
+          "wallClockMs": 40.521,
+          "wallClockMsPerSimSec": 1.654,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 12,
+            "Center Pinch": 15,
+            "Other": 4,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s02",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 27.75,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 247,
+          "avgReroutesPerAgent": 6.86,
+          "simulationSteps": 555,
+          "wallClockMs": 45.314,
+          "wallClockMsPerSimSec": 1.633,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 13,
+            "Center Pinch": 15,
+            "Other": 3,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s03",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 30.2,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 239,
+          "avgReroutesPerAgent": 6.64,
+          "simulationSteps": 604,
+          "wallClockMs": 47.435,
+          "wallClockMsPerSimSec": 1.571,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 13,
+            "Center Pinch": 15,
+            "Other": 3,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s04",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 29.45,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 227,
+          "avgReroutesPerAgent": 6.31,
+          "simulationSteps": 589,
+          "wallClockMs": 42.52,
+          "wallClockMsPerSimSec": 1.444,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 14,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s05",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 22.6,
+          "peakEdgeRatio": 16.85,
+          "peakNodeRatio": 2.73,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 210,
+          "avgReroutesPerAgent": 5.83,
+          "simulationSteps": 452,
+          "wallClockMs": 40.591,
+          "wallClockMsPerSimSec": 1.796,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 15,
+            "Center Pinch": 13,
+            "Other": 1,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s06",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 23.95,
+          "peakEdgeRatio": 16.85,
+          "peakNodeRatio": 1.87,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 216,
+          "avgReroutesPerAgent": 6,
+          "simulationSteps": 479,
+          "wallClockMs": 38.483,
+          "wallClockMsPerSimSec": 1.607,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 13,
+            "Other": 4,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s07",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 25.45,
+          "peakEdgeRatio": 14.9,
+          "peakNodeRatio": 2.11,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 232,
+          "avgReroutesPerAgent": 6.44,
+          "simulationSteps": 509,
+          "wallClockMs": 42.086,
+          "wallClockMsPerSimSec": 1.654,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 17,
+            "Center Pinch": 10,
+            "Other": 3,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s08",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.35,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.96,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 216,
+          "avgReroutesPerAgent": 6,
+          "simulationSteps": 487,
+          "wallClockMs": 39.06,
+          "wallClockMsPerSimSec": 1.604,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 14,
+            "Other": 1,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s09",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 29,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 2.31,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 249,
+          "avgReroutesPerAgent": 6.92,
+          "simulationSteps": 580,
+          "wallClockMs": 48.32,
+          "wallClockMsPerSimSec": 1.666,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 14,
+            "Other": 3,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "congestion_density",
+          "seed": "s10",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 25.3,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2.28,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 219,
+          "avgReroutesPerAgent": 6.08,
+          "simulationSteps": 506,
+          "wallClockMs": 40.943,
+          "wallClockMsPerSimSec": 1.618,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 15,
+            "Other": 3,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ],
+      "full_adaptive": [
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s01",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.25,
+          "peakEdgeRatio": 16.2,
+          "peakNodeRatio": 1.8,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 221,
+          "avgReroutesPerAgent": 6.14,
+          "simulationSteps": 485,
+          "wallClockMs": 37.977,
+          "wallClockMsPerSimSec": 1.566,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 16,
+            "Center Pinch": 12,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s02",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 30.2,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 252,
+          "avgReroutesPerAgent": 7,
+          "simulationSteps": 604,
+          "wallClockMs": 47.86,
+          "wallClockMsPerSimSec": 1.585,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 12,
+            "Center Pinch": 14,
+            "Other": 5,
+            "Lower Service": 5
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s03",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.9,
+          "peakEdgeRatio": 14.9,
+          "peakNodeRatio": 1.87,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 227,
+          "avgReroutesPerAgent": 6.31,
+          "simulationSteps": 498,
+          "wallClockMs": 39.835,
+          "wallClockMsPerSimSec": 1.6,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 18,
+            "Center Pinch": 10,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s04",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 30.1,
+          "peakEdgeRatio": 16.85,
+          "peakNodeRatio": 1.87,
+          "peakQueueCount": 12,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 242,
+          "avgReroutesPerAgent": 6.72,
+          "simulationSteps": 602,
+          "wallClockMs": 44.903,
+          "wallClockMsPerSimSec": 1.492,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 14,
+            "Center Pinch": 13,
+            "Other": 5,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s05",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.6,
+          "peakEdgeRatio": 16.2,
+          "peakNodeRatio": 1.8,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 242,
+          "avgReroutesPerAgent": 6.72,
+          "simulationSteps": 632,
+          "wallClockMs": 46.275,
+          "wallClockMsPerSimSec": 1.464,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 16,
+            "Center Pinch": 12,
+            "Other": 1,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s06",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 26.1,
+          "peakEdgeRatio": 15.55,
+          "peakNodeRatio": 2.3,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 209,
+          "avgReroutesPerAgent": 5.81,
+          "simulationSteps": 522,
+          "wallClockMs": 42.515,
+          "wallClockMsPerSimSec": 1.629,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 17,
+            "Center Pinch": 11,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s07",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 31.7,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 10,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 247,
+          "avgReroutesPerAgent": 6.86,
+          "simulationSteps": 634,
+          "wallClockMs": 46.674,
+          "wallClockMsPerSimSec": 1.472,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 11,
+            "Center Pinch": 15,
+            "Other": 6,
+            "Lower Service": 4
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s08",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 24.55,
+          "peakEdgeRatio": 15.55,
+          "peakNodeRatio": 2.08,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 209,
+          "avgReroutesPerAgent": 5.81,
+          "simulationSteps": 491,
+          "wallClockMs": 40.445,
+          "wallClockMsPerSimSec": 1.647,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 15,
+            "Center Pinch": 11,
+            "Other": 3,
+            "Lower Service": 7
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s09",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 25.45,
+          "peakEdgeRatio": 18.15,
+          "peakNodeRatio": 2,
+          "peakQueueCount": 9,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 216,
+          "avgReroutesPerAgent": 6,
+          "simulationSteps": 509,
+          "wallClockMs": 40.412,
+          "wallClockMsPerSimSec": 1.588,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 13,
+            "Center Pinch": 15,
+            "Other": 2,
+            "Lower Service": 6
+          },
+          "intervention": null,
+          "atSeconds": null
+        },
+        {
+          "entryId": "asymmetric_cascade",
+          "name": "Asymmetric Cascade",
+          "strategy": "full_adaptive",
+          "seed": "s10",
+          "totalAgents": 36,
+          "evacuated": 36,
+          "evacuatedAll": true,
+          "evacuationTimeSec": 29.75,
+          "peakEdgeRatio": 17.5,
+          "peakNodeRatio": 1.93,
+          "peakQueueCount": 11,
+          "peakBlockedDoors": 0,
+          "totalReroutes": 254,
+          "avgReroutesPerAgent": 7.06,
+          "simulationSteps": 595,
+          "wallClockMs": 47.014,
+          "wallClockMsPerSimSec": 1.58,
+          "initialRouteMix": {
+            "Center Pinch": 24,
+            "Upper Gallery": 5,
+            "Lower Service": 7
+          },
+          "routeMixAtTwoSeconds": {
+            "Upper Gallery": 15,
+            "Center Pinch": 14,
+            "Lower Service": 5,
+            "Other": 2
+          },
+          "intervention": null,
+          "atSeconds": null
+        }
+      ]
+    }
+  },
+  "ablationSummary": {
+    "bottleneck_bypass": {
+      "static_only": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 30,
+        "evacuationTimeSec": {
+          "mean": 22.41,
+          "std": 0.43
+        },
+        "peakQueueCount": {
+          "mean": 24.1,
+          "std": 0.3
+        },
+        "peakNodeRatio": {
+          "mean": 2.34,
+          "std": 0.02
+        },
+        "peakEdgeRatio": {
+          "mean": 29.94,
+          "std": 0.19
+        },
+        "totalReroutes": {
+          "mean": 0,
+          "std": 0
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 0.84,
+          "std": 0.04
+        }
+      },
+      "congestion_only": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 30,
+        "evacuationTimeSec": {
+          "mean": 32.27,
+          "std": 0.93
+        },
+        "peakQueueCount": {
+          "mean": 16.4,
+          "std": 2.24
+        },
+        "peakNodeRatio": {
+          "mean": 2.2,
+          "std": 0.09
+        },
+        "peakEdgeRatio": {
+          "mean": 20.37,
+          "std": 1.8
+        },
+        "totalReroutes": {
+          "mean": 245.8,
+          "std": 16.02
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.36,
+          "std": 0.06
+        }
+      },
+      "congestion_density": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 30,
+        "evacuationTimeSec": {
+          "mean": 32.61,
+          "std": 2.61
+        },
+        "peakQueueCount": {
+          "mean": 16,
+          "std": 2.53
+        },
+        "peakNodeRatio": {
+          "mean": 1.95,
+          "std": 0.15
+        },
+        "peakEdgeRatio": {
+          "mean": 22.11,
+          "std": 2.8
+        },
+        "totalReroutes": {
+          "mean": 251.2,
+          "std": 24.71
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.35,
+          "std": 0.05
+        }
+      },
+      "full_adaptive": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 30,
+        "evacuationTimeSec": {
+          "mean": 43.13,
+          "std": 18.9
+        },
+        "peakQueueCount": {
+          "mean": 15.8,
+          "std": 0.87
+        },
+        "peakNodeRatio": {
+          "mean": 2.15,
+          "std": 0.03
+        },
+        "peakEdgeRatio": {
+          "mean": 22.5,
+          "std": 2.38
+        },
+        "totalReroutes": {
+          "mean": 328.7,
+          "std": 105.15
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.3,
+          "std": 0.12
+        }
+      }
+    },
+    "asymmetric_cascade": {
+      "static_only": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 36,
+        "evacuationTimeSec": {
+          "mean": 19.95,
+          "std": 0.37
+        },
+        "peakQueueCount": {
+          "mean": 17.1,
+          "std": 0.54
+        },
+        "peakNodeRatio": {
+          "mean": 2.84,
+          "std": 0.02
+        },
+        "peakEdgeRatio": {
+          "mean": 23.11,
+          "std": 0.4
+        },
+        "totalReroutes": {
+          "mean": 0,
+          "std": 0
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.14,
+          "std": 0.02
+        }
+      },
+      "congestion_only": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 36,
+        "evacuationTimeSec": {
+          "mean": 25.72,
+          "std": 2.66
+        },
+        "peakQueueCount": {
+          "mean": 9.8,
+          "std": 0.87
+        },
+        "peakNodeRatio": {
+          "mean": 2.1,
+          "std": 0.23
+        },
+        "peakEdgeRatio": {
+          "mean": 16.98,
+          "std": 0.96
+        },
+        "totalReroutes": {
+          "mean": 223.3,
+          "std": 17.94
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.59,
+          "std": 0.06
+        }
+      },
+      "congestion_density": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 36,
+        "evacuationTimeSec": {
+          "mean": 26.25,
+          "std": 2.5
+        },
+        "peakQueueCount": {
+          "mean": 9.8,
+          "std": 0.75
+        },
+        "peakNodeRatio": {
+          "mean": 2.17,
+          "std": 0.27
+        },
+        "peakEdgeRatio": {
+          "mean": 17.37,
+          "std": 0.96
+        },
+        "totalReroutes": {
+          "mean": 227.4,
+          "std": 13.08
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.62,
+          "std": 0.08
+        }
+      },
+      "full_adaptive": {
+        "runs": 10,
+        "successRate": 1,
+        "agents": 36,
+        "evacuationTimeSec": {
+          "mean": 27.86,
+          "std": 2.91
+        },
+        "peakQueueCount": {
+          "mean": 10,
+          "std": 1
+        },
+        "peakNodeRatio": {
+          "mean": 1.96,
+          "std": 0.14
+        },
+        "peakEdgeRatio": {
+          "mean": 16.66,
+          "std": 1.09
+        },
+        "totalReroutes": {
+          "mean": 231.9,
+          "std": 16.64
+        },
+        "wallClockMsPerSimSec": {
+          "mean": 1.56,
+          "std": 0.06
+        }
+      }
+    }
+  },
+  "routeShift": {
+    "bottleneck_bypass": {
+      "initial": {
+        "Shortcut": 30
+      },
+      "afterTwoSeconds": {
+        "Shortcut": 11,
+        "Bypass": 19
+      }
+    },
+    "asymmetric_cascade": {
+      "initial": {
+        "Center Pinch": 24,
+        "Upper Gallery": 5,
+        "Lower Service": 7
+      },
+      "afterTwoSeconds": {
+        "Upper Gallery": 14.7,
+        "Center Pinch": 12.7,
+        "Other": 3,
+        "Lower Service": 5.6
+      }
+    }
+  },
+  "interventionRuns": [
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s01",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.45,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.38,
+      "peakQueueCount": 19,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 229,
+      "wallClockMs": 10.829,
+      "wallClockMsPerSimSec": 0.946,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s02",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.7,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.42,
+      "peakQueueCount": 20,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 234,
+      "wallClockMs": 10.877,
+      "wallClockMsPerSimSec": 0.93,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s03",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.35,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.31,
+      "peakQueueCount": 20,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 227,
+      "wallClockMs": 11.455,
+      "wallClockMsPerSimSec": 1.009,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s04",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.85,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.53,
+      "peakQueueCount": 19,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 237,
+      "wallClockMs": 12.44,
+      "wallClockMsPerSimSec": 1.05,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s05",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.25,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.53,
+      "peakQueueCount": 19,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 225,
+      "wallClockMs": 11.183,
+      "wallClockMsPerSimSec": 0.994,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s06",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.45,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.31,
+      "peakQueueCount": 16,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 229,
+      "wallClockMs": 11.21,
+      "wallClockMsPerSimSec": 0.979,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s07",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.15,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.42,
+      "peakQueueCount": 19,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 223,
+      "wallClockMs": 10.192,
+      "wallClockMsPerSimSec": 0.914,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s08",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.55,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.2,
+      "peakQueueCount": 17,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 231,
+      "wallClockMs": 9.952,
+      "wallClockMsPerSimSec": 0.862,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s09",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.5,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.43,
+      "peakQueueCount": 19,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 230,
+      "wallClockMs": 10.203,
+      "wallClockMsPerSimSec": 0.887,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    },
+    {
+      "entryId": "cross_hub",
+      "name": "Cross Hub",
+      "strategy": "full_adaptive",
+      "seed": "s10",
+      "totalAgents": 24,
+      "evacuated": 24,
+      "evacuatedAll": true,
+      "evacuationTimeSec": 11.6,
+      "peakEdgeRatio": 6,
+      "peakNodeRatio": 2.42,
+      "peakQueueCount": 21,
+      "peakBlockedDoors": 1,
+      "totalReroutes": 48,
+      "avgReroutesPerAgent": 2,
+      "simulationSteps": 232,
+      "wallClockMs": 11.186,
+      "wallClockMsPerSimSec": 0.964,
+      "initialRouteMix": {
+        "Other": 24
+      },
+      "routeMixAtTwoSeconds": {
+        "Other": 24
+      },
+      "intervention": "Block North Hub Door",
+      "atSeconds": 2
+    }
+  ],
+  "interventionSummary": {
+    "runs": 10,
+    "successRate": 1,
+    "agents": 24,
+    "evacuationTimeSec": {
+      "mean": 11.48,
+      "std": 0.2
+    },
+    "peakQueueCount": {
+      "mean": 18.9,
+      "std": 1.37
+    },
+    "peakNodeRatio": {
+      "mean": 2.39,
+      "std": 0.1
+    },
+    "peakEdgeRatio": {
+      "mean": 6,
+      "std": 0
+    },
+    "totalReroutes": {
+      "mean": 48,
+      "std": 0
+    },
+    "wallClockMsPerSimSec": {
+      "mean": 0.95,
+      "std": 0.05
+    }
+  },
+  "commandValidation": {
+    "summary": {
+      "total": 10,
+      "passed": 10,
+      "accepted": 8,
+      "rejected": 2,
+      "mapsAvailable": 9
+    },
+    "cases": [
+      {
+        "text": "block north hub door",
+        "expected": "UPDATE_STATUS",
+        "targetId": "edge_north_hub",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "slow west hub door",
+        "expected": "UPDATE_STATUS",
+        "targetId": "edge_west_hub",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "open north hub door",
+        "expected": "UPDATE_STATUS",
+        "targetId": "edge_north_hub",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "spawn 3 archive",
+        "expected": "SPAWN_AGENTS",
+        "targetId": "room_archive",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "spawn 4 lab",
+        "expected": "SPAWN_AGENTS",
+        "targetId": "room_lab",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "pause",
+        "expected": "SYSTEM_CTRL",
+        "targetId": "GLOBAL",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "resume",
+        "expected": "SYSTEM_CTRL",
+        "targetId": "GLOBAL",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "reset",
+        "expected": "SYSTEM_CTRL",
+        "targetId": "GLOBAL",
+        "ok": true,
+        "mode": "accepted"
+      },
+      {
+        "text": "block moon gate",
+        "expected": "reject",
+        "targetId": "-",
+        "ok": true,
+        "mode": "rejected",
+        "message": "未识别目标，请写 b door / c door / exit。"
+      },
+      {
+        "text": "block door",
+        "expected": "reject",
+        "targetId": "-",
+        "ok": true,
+        "mode": "rejected",
+        "message": "Ambiguous target: please specify a door label or id, for example 'block north hub door'."
+      }
+    ]
+  }
+}

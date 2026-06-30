@@ -1,0 +1,934 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "braided_detour",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/braided_detour.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "braided_detour",
+      "name": "Braided Detour",
+      "description": "Upper and lower lanes can cross through a central braid before the final gate.",
+      "examples": [
+        {
+          "label": "Block Upper Lane",
+          "command": "block upper lane door"
+        },
+        {
+          "label": "Slow Center Gate",
+          "command": "slow center gate door"
+        },
+        {
+          "label": "Spawn Cyan",
+          "command": "spawn 3 room_cyan"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": [
+        {
+          "nodeId": "room_cyan",
+          "count": 5
+        },
+        {
+          "nodeId": "room_amber",
+          "count": 4
+        },
+        {
+          "nodeId": "room_olive",
+          "count": 5
+        },
+        {
+          "nodeId": "room_slate",
+          "count": 4
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_cyan",
+      "label": "Cyan Room",
+      "aliases": [
+        "room_cyan",
+        "room cyan",
+        "Cyan Room",
+        "cyan room",
+        "CYAN房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          40,
+          60
+        ],
+        [
+          160,
+          60
+        ],
+        [
+          160,
+          150
+        ],
+        [
+          40,
+          150
+        ]
+      ],
+      "pos": [
+        100,
+        105
+      ]
+    },
+    {
+      "id": "room_amber",
+      "label": "Amber Room",
+      "aliases": [
+        "room_amber",
+        "room amber",
+        "Amber Room",
+        "amber room",
+        "AMBER房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          40,
+          180
+        ],
+        [
+          160,
+          180
+        ],
+        [
+          160,
+          270
+        ],
+        [
+          40,
+          270
+        ]
+      ],
+      "pos": [
+        100,
+        225
+      ]
+    },
+    {
+      "id": "room_olive",
+      "label": "Olive Room",
+      "aliases": [
+        "room_olive",
+        "room olive",
+        "Olive Room",
+        "olive room",
+        "OLIVE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          40,
+          320
+        ],
+        [
+          160,
+          320
+        ],
+        [
+          160,
+          410
+        ],
+        [
+          40,
+          410
+        ]
+      ],
+      "pos": [
+        100,
+        365
+      ]
+    },
+    {
+      "id": "room_slate",
+      "label": "Slate Room",
+      "aliases": [
+        "room_slate",
+        "room slate",
+        "Slate Room",
+        "slate room",
+        "SLATE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          40,
+          460
+        ],
+        [
+          160,
+          460
+        ],
+        [
+          160,
+          550
+        ],
+        [
+          40,
+          550
+        ]
+      ],
+      "pos": [
+        100,
+        505
+      ]
+    },
+    {
+      "id": "west_hub",
+      "label": "West Hub",
+      "aliases": [
+        "west_hub",
+        "west hub",
+        "West Hub",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 36,
+      "boundary": [
+        [
+          160,
+          50
+        ],
+        [
+          260,
+          50
+        ],
+        [
+          260,
+          560
+        ],
+        [
+          160,
+          560
+        ]
+      ],
+      "pos": [
+        210,
+        305
+      ]
+    },
+    {
+      "id": "upper_lane_a",
+      "label": "Upper Lane A",
+      "aliases": [
+        "upper_lane_a",
+        "upper lane a",
+        "Upper Lane A",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 8,
+      "boundary": [
+        [
+          260,
+          60
+        ],
+        [
+          360,
+          60
+        ],
+        [
+          360,
+          170
+        ],
+        [
+          260,
+          170
+        ]
+      ],
+      "pos": [
+        310,
+        115
+      ]
+    },
+    {
+      "id": "upper_lane_b",
+      "label": "Upper Lane B",
+      "aliases": [
+        "upper_lane_b",
+        "upper lane b",
+        "Upper Lane B",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 8,
+      "boundary": [
+        [
+          360,
+          60
+        ],
+        [
+          460,
+          60
+        ],
+        [
+          460,
+          170
+        ],
+        [
+          360,
+          170
+        ]
+      ],
+      "pos": [
+        410,
+        115
+      ]
+    },
+    {
+      "id": "vertical_link",
+      "label": "Vertical Link",
+      "aliases": [
+        "vertical_link",
+        "vertical link",
+        "Vertical Link",
+        "hallway",
+        "corridor",
+        "走廊",
+        "braid"
+      ],
+      "type": "HALLWAY",
+      "capacity": 15,
+      "boundary": [
+        [
+          360,
+          170
+        ],
+        [
+          460,
+          170
+        ],
+        [
+          460,
+          380
+        ],
+        [
+          360,
+          380
+        ]
+      ],
+      "pos": [
+        410,
+        275
+      ]
+    },
+    {
+      "id": "lower_lane_b",
+      "label": "Lower Lane B",
+      "aliases": [
+        "lower_lane_b",
+        "lower lane b",
+        "Lower Lane B",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          360,
+          380
+        ],
+        [
+          460,
+          380
+        ],
+        [
+          460,
+          500
+        ],
+        [
+          360,
+          500
+        ]
+      ],
+      "pos": [
+        410,
+        440
+      ]
+    },
+    {
+      "id": "lower_lane_a",
+      "label": "Lower Lane A",
+      "aliases": [
+        "lower_lane_a",
+        "lower lane a",
+        "Lower Lane A",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          260,
+          380
+        ],
+        [
+          360,
+          380
+        ],
+        [
+          360,
+          500
+        ],
+        [
+          260,
+          500
+        ]
+      ],
+      "pos": [
+        310,
+        440
+      ]
+    },
+    {
+      "id": "center_gate",
+      "label": "Center Gate",
+      "aliases": [
+        "center_gate",
+        "center gate",
+        "Center Gate",
+        "hallway",
+        "corridor",
+        "走廊",
+        "final gate"
+      ],
+      "type": "HALLWAY",
+      "capacity": 20,
+      "boundary": [
+        [
+          460,
+          140
+        ],
+        [
+          560,
+          140
+        ],
+        [
+          560,
+          420
+        ],
+        [
+          460,
+          420
+        ]
+      ],
+      "pos": [
+        510,
+        280
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 13,
+      "boundary": [
+        [
+          560,
+          220
+        ],
+        [
+          710,
+          220
+        ],
+        [
+          710,
+          340
+        ],
+        [
+          560,
+          340
+        ]
+      ],
+      "pos": [
+        635,
+        280
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_cyan_hub",
+      "label": "Cyan Door",
+      "aliases": [
+        "edge_cyan_hub",
+        "edge cyan hub",
+        "Cyan Door",
+        "cyan door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_cyan",
+      "target": "west_hub",
+      "base_weight": 228.25,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        160,
+        105
+      ],
+      "door_points": [
+        [
+          160,
+          90
+        ],
+        [
+          160,
+          120
+        ]
+      ]
+    },
+    {
+      "id": "edge_amber_hub",
+      "label": "Amber Door",
+      "aliases": [
+        "edge_amber_hub",
+        "edge amber hub",
+        "Amber Door",
+        "amber door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_amber",
+      "target": "west_hub",
+      "base_weight": 136.01,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        160,
+        225
+      ],
+      "door_points": [
+        [
+          160,
+          210
+        ],
+        [
+          160,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "edge_olive_hub",
+      "label": "Olive Door",
+      "aliases": [
+        "edge_olive_hub",
+        "edge olive hub",
+        "Olive Door",
+        "olive door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_olive",
+      "target": "west_hub",
+      "base_weight": 125.3,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        160,
+        365
+      ],
+      "door_points": [
+        [
+          160,
+          350
+        ],
+        [
+          160,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "edge_slate_hub",
+      "label": "Slate Door",
+      "aliases": [
+        "edge_slate_hub",
+        "edge slate hub",
+        "Slate Door",
+        "slate door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_slate",
+      "target": "west_hub",
+      "base_weight": 228.25,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        160,
+        505
+      ],
+      "door_points": [
+        [
+          160,
+          490
+        ],
+        [
+          160,
+          520
+        ]
+      ]
+    },
+    {
+      "id": "edge_hub_upper_a",
+      "label": "Upper Lane Door",
+      "aliases": [
+        "edge_hub_upper_a",
+        "edge hub upper a",
+        "Upper Lane Door",
+        "upper lane door",
+        "door a",
+        "A房门"
+      ],
+      "source": "west_hub",
+      "target": "upper_lane_a",
+      "base_weight": 214.71,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        260,
+        105
+      ],
+      "door_points": [
+        [
+          260,
+          90
+        ],
+        [
+          260,
+          120
+        ]
+      ]
+    },
+    {
+      "id": "edge_upper_chain",
+      "label": "Upper Chain Door",
+      "aliases": [
+        "edge_upper_chain",
+        "edge upper chain",
+        "Upper Chain Door",
+        "upper chain door",
+        "door chain",
+        "CHAIN房门"
+      ],
+      "source": "upper_lane_a",
+      "target": "upper_lane_b",
+      "base_weight": 100,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        360,
+        105
+      ],
+      "door_points": [
+        [
+          360,
+          90
+        ],
+        [
+          360,
+          120
+        ]
+      ]
+    },
+    {
+      "id": "edge_hub_lower_a",
+      "label": "Lower Lane Door",
+      "aliases": [
+        "edge_hub_lower_a",
+        "edge hub lower a",
+        "Lower Lane Door",
+        "lower lane door",
+        "door a",
+        "A房门"
+      ],
+      "source": "west_hub",
+      "target": "lower_lane_a",
+      "base_weight": 168,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        260,
+        437.5
+      ],
+      "door_points": [
+        [
+          260,
+          420
+        ],
+        [
+          260,
+          455
+        ]
+      ]
+    },
+    {
+      "id": "edge_lower_chain",
+      "label": "Lower Chain Door",
+      "aliases": [
+        "edge_lower_chain",
+        "edge lower chain",
+        "Lower Chain Door",
+        "lower chain door",
+        "door chain",
+        "CHAIN房门"
+      ],
+      "source": "lower_lane_b",
+      "target": "lower_lane_a",
+      "base_weight": 100,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        360,
+        437.5
+      ],
+      "door_points": [
+        [
+          360,
+          420
+        ],
+        [
+          360,
+          455
+        ]
+      ]
+    },
+    {
+      "id": "edge_upper_braid",
+      "label": "Upper Braid Door",
+      "aliases": [
+        "edge_upper_braid",
+        "edge upper braid",
+        "Upper Braid Door",
+        "upper braid door",
+        "door braid",
+        "BRAID房门"
+      ],
+      "source": "upper_lane_b",
+      "target": "vertical_link",
+      "base_weight": 160,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        410,
+        170
+      ],
+      "door_points": [
+        [
+          395,
+          170
+        ],
+        [
+          425,
+          170
+        ]
+      ]
+    },
+    {
+      "id": "edge_braid_lower",
+      "label": "Lower Braid Door",
+      "aliases": [
+        "edge_braid_lower",
+        "edge braid lower",
+        "Lower Braid Door",
+        "lower braid door",
+        "door lower",
+        "LOWER房门"
+      ],
+      "source": "vertical_link",
+      "target": "lower_lane_b",
+      "base_weight": 165,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        410,
+        380
+      ],
+      "door_points": [
+        [
+          395,
+          380
+        ],
+        [
+          425,
+          380
+        ]
+      ]
+    },
+    {
+      "id": "edge_upper_gate",
+      "label": "Upper Gate Door",
+      "aliases": [
+        "edge_upper_gate",
+        "edge upper gate",
+        "Upper Gate Door",
+        "upper gate door",
+        "door gate",
+        "GATE房门"
+      ],
+      "source": "upper_lane_b",
+      "target": "center_gate",
+      "base_weight": 192.94,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        460,
+        150
+      ],
+      "door_points": [
+        [
+          460,
+          135
+        ],
+        [
+          460,
+          165
+        ]
+      ]
+    },
+    {
+      "id": "edge_braid_gate",
+      "label": "Center Gate Door",
+      "aliases": [
+        "edge_braid_gate",
+        "edge braid gate",
+        "Center Gate Door",
+        "center gate door",
+        "door gate",
+        "GATE房门"
+      ],
+      "source": "vertical_link",
+      "target": "center_gate",
+      "base_weight": 100.12,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        460,
+        275
+      ],
+      "door_points": [
+        [
+          460,
+          245
+        ],
+        [
+          460,
+          305
+        ]
+      ]
+    },
+    {
+      "id": "edge_lower_gate",
+      "label": "Lower Gate Door",
+      "aliases": [
+        "edge_lower_gate",
+        "edge lower gate",
+        "Lower Gate Door",
+        "lower gate door",
+        "door gate",
+        "GATE房门"
+      ],
+      "source": "lower_lane_b",
+      "target": "center_gate",
+      "base_weight": 188.68,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 25,
+      "portal_pos": [
+        460,
+        407.5
+      ],
+      "door_points": [
+        [
+          460,
+          395
+        ],
+        [
+          460,
+          420
+        ]
+      ]
+    },
+    {
+      "id": "edge_gate_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_gate_exit",
+        "edge gate exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "center_gate",
+      "target": "exit_east",
+      "base_weight": 125,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        560,
+        280
+      ],
+      "door_points": [
+        [
+          560,
+          250
+        ],
+        [
+          560,
+          310
+        ]
+      ]
+    }
+  ]
+}

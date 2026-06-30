@@ -1,0 +1,483 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "double_corridor_merge",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/double_corridor_merge.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "double_corridor_merge",
+      "name": "Double Corridor Merge",
+      "description": "Upper and lower corridors merge into one middle zone before the exit.",
+      "examples": [
+        {
+          "label": "Block Upper Merge Door",
+          "command": "block upper merge door"
+        },
+        {
+          "label": "Slow Lower Merge Door",
+          "command": "slow lower merge door"
+        },
+        {
+          "label": "Spawn 5 in Alpha",
+          "command": "spawn 5 room_alpha"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_alpha",
+      "label": "Room Alpha",
+      "aliases": [
+        "room_alpha",
+        "room alpha",
+        "Room Alpha",
+        "alpha room",
+        "ALPHA房间"
+      ],
+      "type": "ROOM",
+      "capacity": 12,
+      "boundary": [
+        [
+          40,
+          70
+        ],
+        [
+          190,
+          70
+        ],
+        [
+          190,
+          180
+        ],
+        [
+          40,
+          180
+        ]
+      ],
+      "pos": [
+        115,
+        125
+      ]
+    },
+    {
+      "id": "room_beta",
+      "label": "Room Beta",
+      "aliases": [
+        "room_beta",
+        "room beta",
+        "Room Beta",
+        "beta room",
+        "BETA房间"
+      ],
+      "type": "ROOM",
+      "capacity": 12,
+      "boundary": [
+        [
+          40,
+          260
+        ],
+        [
+          190,
+          260
+        ],
+        [
+          190,
+          370
+        ],
+        [
+          40,
+          370
+        ]
+      ],
+      "pos": [
+        115,
+        315
+      ]
+    },
+    {
+      "id": "room_gamma",
+      "label": "Room Gamma",
+      "aliases": [
+        "room_gamma",
+        "room gamma",
+        "Room Gamma",
+        "gamma room",
+        "GAMMA房间"
+      ],
+      "type": "ROOM",
+      "capacity": 12,
+      "boundary": [
+        [
+          40,
+          440
+        ],
+        [
+          190,
+          440
+        ],
+        [
+          190,
+          550
+        ],
+        [
+          40,
+          550
+        ]
+      ],
+      "pos": [
+        115,
+        495
+      ]
+    },
+    {
+      "id": "hallway_upper",
+      "label": "Upper Hallway",
+      "aliases": [
+        "hallway_upper",
+        "hallway upper",
+        "Upper Hallway",
+        "upper hallway",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 19,
+      "boundary": [
+        [
+          190,
+          40
+        ],
+        [
+          340,
+          40
+        ],
+        [
+          340,
+          220
+        ],
+        [
+          190,
+          220
+        ]
+      ],
+      "pos": [
+        265,
+        130
+      ]
+    },
+    {
+      "id": "hallway_lower",
+      "label": "Lower Hallway",
+      "aliases": [
+        "hallway_lower",
+        "hallway lower",
+        "Lower Hallway",
+        "lower hallway",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 35,
+      "boundary": [
+        [
+          190,
+          240
+        ],
+        [
+          340,
+          240
+        ],
+        [
+          340,
+          570
+        ],
+        [
+          190,
+          570
+        ]
+      ],
+      "pos": [
+        265,
+        405
+      ]
+    },
+    {
+      "id": "merge_hallway",
+      "label": "Merge Hall",
+      "aliases": [
+        "merge_hallway",
+        "merge hallway",
+        "Merge Hall",
+        "merge hall",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 23,
+      "boundary": [
+        [
+          340,
+          160
+        ],
+        [
+          470,
+          160
+        ],
+        [
+          470,
+          410
+        ],
+        [
+          340,
+          410
+        ]
+      ],
+      "pos": [
+        405,
+        285
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 15,
+      "boundary": [
+        [
+          470,
+          220
+        ],
+        [
+          640,
+          220
+        ],
+        [
+          640,
+          340
+        ],
+        [
+          470,
+          340
+        ]
+      ],
+      "pos": [
+        555,
+        280
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_alpha_upper",
+      "label": "Alpha Door",
+      "aliases": [
+        "edge_alpha_upper",
+        "edge alpha upper",
+        "Alpha Door",
+        "alpha door",
+        "door upper",
+        "UPPER房门"
+      ],
+      "source": "room_alpha",
+      "target": "hallway_upper",
+      "base_weight": 150.08,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        190,
+        125
+      ],
+      "door_points": [
+        [
+          190,
+          100
+        ],
+        [
+          190,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "edge_beta_lower",
+      "label": "Beta Door",
+      "aliases": [
+        "edge_beta_lower",
+        "edge beta lower",
+        "Beta Door",
+        "beta door",
+        "door lower",
+        "LOWER房门"
+      ],
+      "source": "room_beta",
+      "target": "hallway_lower",
+      "base_weight": 174.93,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        190,
+        315
+      ],
+      "door_points": [
+        [
+          190,
+          290
+        ],
+        [
+          190,
+          340
+        ]
+      ]
+    },
+    {
+      "id": "edge_gamma_lower",
+      "label": "Gamma Door",
+      "aliases": [
+        "edge_gamma_lower",
+        "edge gamma lower",
+        "Gamma Door",
+        "gamma door",
+        "door lower",
+        "LOWER房门"
+      ],
+      "source": "room_gamma",
+      "target": "hallway_lower",
+      "base_weight": 174.93,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        190,
+        490
+      ],
+      "door_points": [
+        [
+          190,
+          465
+        ],
+        [
+          190,
+          515
+        ]
+      ]
+    },
+    {
+      "id": "edge_upper_merge",
+      "label": "Upper Merge Door",
+      "aliases": [
+        "edge_upper_merge",
+        "edge upper merge",
+        "Upper Merge Door",
+        "upper merge door",
+        "door merge",
+        "MERGE房门"
+      ],
+      "source": "hallway_upper",
+      "target": "merge_hallway",
+      "base_weight": 208.87,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        340,
+        195
+      ],
+      "door_points": [
+        [
+          340,
+          180
+        ],
+        [
+          340,
+          210
+        ]
+      ]
+    },
+    {
+      "id": "edge_lower_merge",
+      "label": "Lower Merge Door",
+      "aliases": [
+        "edge_lower_merge",
+        "edge lower merge",
+        "Lower Merge Door",
+        "lower merge door",
+        "door merge",
+        "MERGE房门"
+      ],
+      "source": "hallway_lower",
+      "target": "merge_hallway",
+      "base_weight": 184.39,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 55,
+      "portal_pos": [
+        340,
+        332.5
+      ],
+      "door_points": [
+        [
+          340,
+          305
+        ],
+        [
+          340,
+          360
+        ]
+      ]
+    },
+    {
+      "id": "edge_merge_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_merge_exit",
+        "edge merge exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "merge_hallway",
+      "target": "exit_east",
+      "base_weight": 150.08,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 70,
+      "portal_pos": [
+        470,
+        290
+      ],
+      "door_points": [
+        [
+          470,
+          255
+        ],
+        [
+          470,
+          325
+        ]
+      ]
+    }
+  ]
+}

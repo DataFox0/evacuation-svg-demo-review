@@ -1,0 +1,486 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "zigzag_escape",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/zigzag_escape.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "zigzag_escape",
+      "name": "Zigzag Escape",
+      "description": "A zigzag corridor requires repeated portal turns before agents can evacuate.",
+      "examples": [
+        {
+          "label": "Block Middle Connector",
+          "command": "block middle connector door"
+        },
+        {
+          "label": "Slow Red Room Door",
+          "command": "slow red room door"
+        },
+        {
+          "label": "Spawn 4 in Green",
+          "command": "spawn 4 room_green"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_red",
+      "label": "Red Room",
+      "aliases": [
+        "room_red",
+        "room red",
+        "Red Room",
+        "red room",
+        "RED房间"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          40,
+          80
+        ],
+        [
+          190,
+          80
+        ],
+        [
+          190,
+          200
+        ],
+        [
+          40,
+          200
+        ]
+      ],
+      "pos": [
+        115,
+        140
+      ]
+    },
+    {
+      "id": "room_blue",
+      "label": "Blue Room",
+      "aliases": [
+        "room_blue",
+        "room blue",
+        "Blue Room",
+        "blue room",
+        "BLUE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          40,
+          240
+        ],
+        [
+          190,
+          240
+        ],
+        [
+          190,
+          360
+        ],
+        [
+          40,
+          360
+        ]
+      ],
+      "pos": [
+        115,
+        300
+      ]
+    },
+    {
+      "id": "room_green",
+      "label": "Green Room",
+      "aliases": [
+        "room_green",
+        "room green",
+        "Green Room",
+        "green room",
+        "GREEN房间"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          40,
+          420
+        ],
+        [
+          190,
+          420
+        ],
+        [
+          190,
+          540
+        ],
+        [
+          40,
+          540
+        ]
+      ],
+      "pos": [
+        115,
+        480
+      ]
+    },
+    {
+      "id": "hallway_north",
+      "label": "North Hall",
+      "aliases": [
+        "hallway_north",
+        "hallway north",
+        "North Hall",
+        "north hall",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 25,
+      "boundary": [
+        [
+          190,
+          40
+        ],
+        [
+          340,
+          40
+        ],
+        [
+          340,
+          270
+        ],
+        [
+          190,
+          270
+        ]
+      ],
+      "pos": [
+        265,
+        155
+      ]
+    },
+    {
+      "id": "hallway_connector",
+      "label": "Middle Connector",
+      "aliases": [
+        "hallway_connector",
+        "hallway connector",
+        "Middle Connector",
+        "middle connector",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 15,
+      "boundary": [
+        [
+          340,
+          220
+        ],
+        [
+          460,
+          220
+        ],
+        [
+          460,
+          400
+        ],
+        [
+          340,
+          400
+        ]
+      ],
+      "pos": [
+        400,
+        310
+      ]
+    },
+    {
+      "id": "hallway_south",
+      "label": "South Hall",
+      "aliases": [
+        "hallway_south",
+        "hallway south",
+        "South Hall",
+        "south hall",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 19,
+      "boundary": [
+        [
+          190,
+          380
+        ],
+        [
+          340,
+          380
+        ],
+        [
+          340,
+          560
+        ],
+        [
+          190,
+          560
+        ]
+      ],
+      "pos": [
+        265,
+        470
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 15,
+      "boundary": [
+        [
+          460,
+          250
+        ],
+        [
+          630,
+          250
+        ],
+        [
+          630,
+          370
+        ],
+        [
+          460,
+          370
+        ]
+      ],
+      "pos": [
+        545,
+        310
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_red_north",
+      "label": "Red Door",
+      "aliases": [
+        "edge_red_north",
+        "edge red north",
+        "Red Door",
+        "red door",
+        "door north",
+        "NORTH房门",
+        "red room door"
+      ],
+      "source": "room_red",
+      "target": "hallway_north",
+      "base_weight": 150.75,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        190,
+        135
+      ],
+      "door_points": [
+        [
+          190,
+          110
+        ],
+        [
+          190,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "edge_blue_north",
+      "label": "Blue Door",
+      "aliases": [
+        "edge_blue_north",
+        "edge blue north",
+        "Blue Door",
+        "blue door",
+        "door north",
+        "NORTH房门",
+        "blue room door"
+      ],
+      "source": "room_blue",
+      "target": "hallway_north",
+      "base_weight": 208.63,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 25,
+      "portal_pos": [
+        190,
+        257.5
+      ],
+      "door_points": [
+        [
+          190,
+          245
+        ],
+        [
+          190,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "edge_north_connector",
+      "label": "North Connector Door",
+      "aliases": [
+        "edge_north_connector",
+        "edge north connector",
+        "North Connector Door",
+        "north connector door",
+        "door connector",
+        "CONNECTOR房门"
+      ],
+      "source": "hallway_north",
+      "target": "hallway_connector",
+      "base_weight": 205.55,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        340,
+        245
+      ],
+      "door_points": [
+        [
+          340,
+          230
+        ],
+        [
+          340,
+          260
+        ]
+      ]
+    },
+    {
+      "id": "edge_connector_south",
+      "label": "Middle Connector Door",
+      "aliases": [
+        "edge_connector_south",
+        "edge connector south",
+        "Middle Connector Door",
+        "middle connector door",
+        "door south",
+        "SOUTH房门"
+      ],
+      "source": "hallway_connector",
+      "target": "hallway_south",
+      "base_weight": 209.34,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 13,
+      "portal_pos": [
+        340,
+        391.5
+      ],
+      "door_points": [
+        [
+          340,
+          385
+        ],
+        [
+          340,
+          398
+        ]
+      ]
+    },
+    {
+      "id": "edge_green_south",
+      "label": "Green Door",
+      "aliases": [
+        "edge_green_south",
+        "edge green south",
+        "Green Door",
+        "green door",
+        "door south",
+        "SOUTH房门",
+        "green room door"
+      ],
+      "source": "room_green",
+      "target": "hallway_south",
+      "base_weight": 150.33,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 55,
+      "portal_pos": [
+        190,
+        477.5
+      ],
+      "door_points": [
+        [
+          190,
+          450
+        ],
+        [
+          190,
+          505
+        ]
+      ]
+    },
+    {
+      "id": "edge_connector_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_connector_exit",
+        "edge connector exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "hallway_connector",
+      "target": "exit_east",
+      "base_weight": 145,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 65,
+      "portal_pos": [
+        460,
+        307.5
+      ],
+      "door_points": [
+        [
+          460,
+          275
+        ],
+        [
+          460,
+          340
+        ]
+      ]
+    }
+  ]
+}

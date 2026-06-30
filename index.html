@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evacuation SVG Demo</title>
+    <link rel="stylesheet" href="./src/visualization/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="stage">
+        <span class="eyebrow">SVG + Graph Routing</span>
+        <h1 id="map-title">Runtime Current</h1>
+        <p id="map-lead" class="lead">
+          Runtime and demo maps now share the same parser, graph router, and renderer pipeline.
+        </p>
+        <p id="map-summary" class="map-summary"></p>
+        <div id="map-host" aria-label="evacuation map"></div>
+      </section>
+
+      <aside class="panel">
+        <section>
+          <h2 class="section-title">Map Switch</h2>
+          <select id="map-select" class="map-select" aria-label="select map"></select>
+          <p class="note">
+            `Runtime Current` loads `runtime_map.svg` and `runtime_graph.json`; the remaining entries
+            are generated demo maps.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="section-title">Control</h2>
+          <form id="command-form">
+            <input
+              id="command-input"
+              type="text"
+              placeholder="Example: block door b / slow door c / spawn 4 room_a"
+              autocomplete="off"
+            />
+            <button class="primary-btn" type="submit">Apply Command</button>
+          </form>
+          <div id="example-commands" class="chip-row"></div>
+          <button id="replay-demo" class="secondary-btn" type="button">Replay Demo</button>
+        </section>
+
+        <section>
+          <h2 class="section-title">Runtime</h2>
+          <div id="status-bar"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Stats</h2>
+          <div id="stats"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Legend</h2>
+          <ul class="legend">
+            <li><span class="swatch normal"></span> Door Normal</li>
+            <li><span class="swatch slow"></span> Door Slow</li>
+            <li><span class="swatch blocked"></span> Door Blocked</li>
+            <li><span class="swatch agent"></span> Agent Evacuating</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

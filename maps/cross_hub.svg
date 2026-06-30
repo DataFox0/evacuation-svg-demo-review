@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_north" class="space room" data-label="North Room" data-aliases="north room" x="230" y="50" width="170" height="120" rx="12" ry="12" />
+    <rect id="room_west" class="space room" data-label="West Room" data-aliases="west room" x="40" y="220" width="150" height="120" rx="12" ry="12" />
+    <rect id="room_archive" class="space room" data-label="Archive" data-aliases="archive room,archive" x="40" y="360" width="150" height="120" rx="12" ry="12" />
+    <rect id="room_south" class="space room" data-label="South Room" data-aliases="south room" x="230" y="430" width="170" height="120" rx="12" ry="12" />
+    <rect id="hub_center" class="space hallway" data-label="Central Hub" data-aliases="hub,central hub" x="190" y="170" width="210" height="260" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="400" y="250" width="180" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_north_hub" class="door normal" data-label="North Hub Door" data-aliases="north hub door" x1="280" y1="170" x2="340" y2="170" />
+    <line id="edge_west_hub" class="door normal" data-label="West Hub Door" data-aliases="west hub door" x1="190" y1="250" x2="190" y2="320" />
+    <line id="edge_archive_hub" class="door normal" data-label="Archive Hub Door" data-aliases="archive hub door" x1="190" y1="385" x2="190" y2="420" />
+    <line id="edge_south_hub" class="door normal" data-label="South Hub Door" data-aliases="south hub door" x1="280" y1="430" x2="340" y2="430" />
+    <line id="edge_hub_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="400" y1="275" x2="400" y2="345" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Cross Hub Plan</text>
+    <text class="hint" x="40" y="50">Rooms converge into a central hub before egress</text>
+    <text class="space-label" x="315" y="110">North Room</text>
+    <text class="space-label" x="115" y="280">West Room</text>
+    <text class="space-label" x="115" y="420">Archive</text>
+    <text class="space-label" x="315" y="490">South Room</text>
+    <text class="space-label" x="295" y="300">Central Hub</text>
+    <text class="space-label" x="490" y="310">Evacuation Point</text>
+  </g>
+</svg>

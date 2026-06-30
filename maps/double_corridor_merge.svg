@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_alpha" class="space room" data-label="Room Alpha" data-aliases="alpha room,room alpha" x="40" y="70" width="150" height="110" rx="12" ry="12" />
+    <rect id="room_beta" class="space room" data-label="Room Beta" data-aliases="beta room,room beta" x="40" y="260" width="150" height="110" rx="12" ry="12" />
+    <rect id="room_gamma" class="space room" data-label="Room Gamma" data-aliases="gamma room,room gamma" x="40" y="440" width="150" height="110" rx="12" ry="12" />
+    <rect id="hallway_upper" class="space hallway" data-label="Upper Hallway" data-aliases="upper hallway" x="190" y="40" width="150" height="180" rx="12" ry="12" />
+    <rect id="hallway_lower" class="space hallway" data-label="Lower Hallway" data-aliases="lower hallway" x="190" y="240" width="150" height="330" rx="12" ry="12" />
+    <rect id="merge_hallway" class="space hallway" data-label="Merge Hall" data-aliases="merge hall,merge hallway" x="340" y="160" width="130" height="250" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="470" y="220" width="170" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_alpha_upper" class="door normal" data-label="Alpha Door" data-aliases="alpha door" x1="190" y1="100" x2="190" y2="150" />
+    <line id="edge_beta_lower" class="door normal" data-label="Beta Door" data-aliases="beta door" x1="190" y1="290" x2="190" y2="340" />
+    <line id="edge_gamma_lower" class="door normal" data-label="Gamma Door" data-aliases="gamma door" x1="190" y1="465" x2="190" y2="515" />
+    <line id="edge_upper_merge" class="door normal" data-label="Upper Merge Door" data-aliases="upper merge door" x1="340" y1="180" x2="340" y2="210" />
+    <line id="edge_lower_merge" class="door normal" data-label="Lower Merge Door" data-aliases="lower merge door" x1="340" y1="305" x2="340" y2="360" />
+    <line id="edge_merge_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="470" y1="255" x2="470" y2="325" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Double Corridor Merge</text>
+    <text class="hint" x="40" y="50">Upper and lower corridors merge before the exit</text>
+    <text class="space-label" x="115" y="125">Room Alpha</text>
+    <text class="space-label" x="115" y="315">Room Beta</text>
+    <text class="space-label" x="115" y="495">Room Gamma</text>
+    <text class="space-label" x="265" y="130">Upper Hallway</text>
+    <text class="space-label" x="265" y="405">Lower Hallway</text>
+    <text class="space-label" x="405" y="285">Merge Hall</text>
+    <text class="space-label" x="555" y="280">Evacuation Point</text>
+  </g>
+</svg>

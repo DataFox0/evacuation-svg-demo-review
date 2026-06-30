@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_archive" class="space room" data-label="Archive" data-aliases="archive room,archive" x="36" y="52" width="118" height="92" rx="12" ry="12" />
+    <rect id="room_design" class="space room" data-label="Design" data-aliases="design room,design" x="36" y="195" width="118" height="102" rx="12" ry="12" />
+    <rect id="room_ops" class="space room" data-label="Operations" data-aliases="operations room,ops room" x="36" y="430" width="118" height="102" rx="12" ry="12" />
+    <rect id="west_spine" class="space hallway" data-label="West Spine" data-aliases="west spine,main west hall" x="154" y="72" width="108" height="470" rx="12" ry="12" />
+    <rect id="north_gallery" class="space hallway" data-label="North Gallery" data-aliases="north gallery,upper gallery" x="262" y="60" width="130" height="92" rx="12" ry="12" />
+    <rect id="upper_ramp" class="space hallway" data-label="Upper Ramp" data-aliases="upper ramp,ramp" x="392" y="44" width="100" height="126" rx="12" ry="12" />
+    <rect id="pinch_bridge" class="space hallway" data-label="Center Pinch" data-aliases="center pinch,pinch bridge" x="262" y="220" width="110" height="70" rx="12" ry="12" />
+    <rect id="side_court" class="space hallway" data-label="Side Court" data-aliases="side court,court" x="372" y="190" width="120" height="120" rx="12" ry="12" />
+    <rect id="service_drop" class="space hallway" data-label="Service Drop" data-aliases="service drop,drop shaft" x="340" y="310" width="80" height="130" rx="12" ry="12" />
+    <rect id="south_loop" class="space hallway" data-label="South Loop" data-aliases="south loop,lower loop" x="180" y="440" width="160" height="92" rx="12" ry="12" />
+    <rect id="loading_lane" class="space hallway" data-label="Loading Lane" data-aliases="loading lane,service lane" x="420" y="400" width="150" height="120" rx="12" ry="12" />
+    <rect id="room_studio" class="space room" data-label="Studio" data-aliases="studio room,studio" x="492" y="20" width="150" height="90" rx="12" ry="12" />
+    <rect id="room_lab" class="space room" data-label="Lab" data-aliases="lab room,lab" x="570" y="430" width="130" height="90" rx="12" ry="12" />
+    <rect id="east_atrium" class="space hallway" data-label="East Atrium" data-aliases="east atrium,atrium" x="492" y="150" width="138" height="260" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="630" y="230" width="90" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_archive_spine" class="door normal" data-label="Archive Door" data-aliases="archive door" x1="154" y1="86" x2="154" y2="116" />
+    <line id="edge_design_spine" class="door normal" data-label="Design Door" data-aliases="design door" x1="154" y1="228" x2="154" y2="264" />
+    <line id="edge_ops_spine" class="door normal" data-label="Operations Door" data-aliases="operations door,ops door" x1="154" y1="462" x2="154" y2="500" />
+    <line id="edge_studio_ramp" class="door normal" data-label="Studio Door" data-aliases="studio door" x1="492" y1="62" x2="492" y2="96" />
+    <line id="edge_lab_loading" class="door normal" data-label="Lab Door" data-aliases="lab door" x1="570" y1="450" x2="570" y2="490" />
+    <line id="edge_spine_north" class="door normal" data-label="Spine North Door" data-aliases="spine north door" x1="262" y1="92" x2="262" y2="126" />
+    <line id="edge_spine_pinch" class="door normal" data-label="Center Pinch Door" data-aliases="center pinch door,pinch door" x1="262" y1="238" x2="262" y2="252" />
+    <line id="edge_spine_south" class="door normal" data-label="Spine South Door" data-aliases="spine south door" x1="262" y1="460" x2="262" y2="500" />
+    <line id="edge_north_ramp" class="door normal" data-label="North Ramp Door" data-aliases="north ramp door" x1="392" y1="88" x2="392" y2="120" />
+    <line id="edge_ramp_atrium" class="door normal" data-label="Ramp Atrium Door" data-aliases="ramp atrium door" x1="492" y1="150" x2="492" y2="180" />
+    <line id="edge_pinch_side" class="door normal" data-label="Pinch Side Door" data-aliases="pinch side door" x1="372" y1="236" x2="372" y2="254" />
+    <line id="edge_side_atrium" class="door normal" data-label="Side Atrium Door" data-aliases="side atrium door" x1="492" y1="228" x2="492" y2="278" />
+    <line id="edge_side_drop" class="door normal" data-label="Side Drop Door" data-aliases="side drop door" x1="380" y1="310" x2="412" y2="310" />
+    <line id="edge_drop_loading" class="door normal" data-label="Drop Loading Door" data-aliases="drop loading door" x1="420" y1="406" x2="420" y2="434" />
+    <line id="edge_loading_atrium" class="door normal" data-label="Loading Atrium Door" data-aliases="loading atrium door" x1="520" y1="400" x2="548" y2="400" />
+    <line id="edge_atrium_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="630" y1="250" x2="630" y2="320" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Asymmetric Cascade</text>
+    <text class="hint" x="40" y="50">Non-symmetric topology emphasizes autonomous route choice under changing local congestion</text>
+    <text class="space-label" x="95" y="98">Archive</text>
+    <text class="space-label" x="95" y="246">Design</text>
+    <text class="space-label" x="95" y="481">Operations</text>
+    <text class="space-label" x="208" y="307">West Spine</text>
+    <text class="space-label" x="327" y="106">North Gallery</text>
+    <text class="space-label" x="442" y="107">Upper Ramp</text>
+    <text class="space-label" x="317" y="255">Center Pinch</text>
+    <text class="space-label" x="432" y="250">Side Court</text>
+    <text class="space-label" x="380" y="375">Service Drop</text>
+    <text class="space-label" x="260" y="486">South Loop</text>
+    <text class="space-label" x="495" y="460">Loading Lane</text>
+    <text class="space-label" x="567" y="65">Studio</text>
+    <text class="space-label" x="635" y="475">Lab</text>
+    <text class="space-label" x="561" y="280">East Atrium</text>
+    <text class="space-label" x="675" y="290">Evacuation Point</text>
+  </g>
+</svg>

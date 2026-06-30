@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_red" class="space room" data-label="Red Room" data-aliases="red room" x="40" y="80" width="150" height="120" rx="12" ry="12" />
+    <rect id="room_blue" class="space room" data-label="Blue Room" data-aliases="blue room" x="40" y="240" width="150" height="120" rx="12" ry="12" />
+    <rect id="room_green" class="space room" data-label="Green Room" data-aliases="green room" x="40" y="420" width="150" height="120" rx="12" ry="12" />
+    <rect id="hallway_north" class="space hallway" data-label="North Hall" data-aliases="north hall" x="190" y="40" width="150" height="230" rx="12" ry="12" />
+    <rect id="hallway_connector" class="space hallway" data-label="Middle Connector" data-aliases="middle connector" x="340" y="220" width="120" height="180" rx="12" ry="12" />
+    <rect id="hallway_south" class="space hallway" data-label="South Hall" data-aliases="south hall" x="190" y="380" width="150" height="180" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="460" y="250" width="170" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_red_north" class="door normal" data-label="Red Door" data-aliases="red room door,red door" x1="190" y1="110" x2="190" y2="160" />
+    <line id="edge_blue_north" class="door normal" data-label="Blue Door" data-aliases="blue room door,blue door" x1="190" y1="245" x2="190" y2="270" />
+    <line id="edge_north_connector" class="door normal" data-label="North Connector Door" data-aliases="north connector door" x1="340" y1="230" x2="340" y2="260" />
+    <line id="edge_connector_south" class="door normal" data-label="Middle Connector Door" data-aliases="middle connector door" x1="340" y1="385" x2="340" y2="398" />
+    <line id="edge_green_south" class="door normal" data-label="Green Door" data-aliases="green room door,green door" x1="190" y1="450" x2="190" y2="505" />
+    <line id="edge_connector_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="460" y1="275" x2="460" y2="340" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Zigzag Escape</text>
+    <text class="hint" x="40" y="50">Several portal turns are required before reaching the exit</text>
+    <text class="space-label" x="115" y="140">Red Room</text>
+    <text class="space-label" x="115" y="300">Blue Room</text>
+    <text class="space-label" x="115" y="480">Green Room</text>
+    <text class="space-label" x="265" y="155">North Hall</text>
+    <text class="space-label" x="400" y="310">Middle Connector</text>
+    <text class="space-label" x="265" y="470">South Hall</text>
+    <text class="space-label" x="545" y="310">Evacuation Point</text>
+  </g>
+</svg>

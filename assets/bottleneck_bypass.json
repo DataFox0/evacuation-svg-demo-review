@@ -1,0 +1,665 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "bottleneck_bypass",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/bottleneck_bypass.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "bottleneck_bypass",
+      "name": "Bottleneck Bypass",
+      "description": "The shortest route is narrower; under heavy flow, agents shift to a longer but wider bypass.",
+      "examples": [
+        {
+          "label": "Increase Congestion",
+          "command": "spawn 8 room_orange"
+        },
+        {
+          "label": "Block Shortcut Lobby Door",
+          "command": "block shortcut lobby door"
+        },
+        {
+          "label": "Slow Exit Door",
+          "command": "slow exit door"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": [
+        {
+          "nodeId": "room_orange",
+          "count": 8
+        },
+        {
+          "nodeId": "room_teal",
+          "count": 8
+        },
+        {
+          "nodeId": "room_violet",
+          "count": 6
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_orange",
+      "label": "Orange Room",
+      "aliases": [
+        "room_orange",
+        "room orange",
+        "Orange Room",
+        "orange room",
+        "ORANGE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 10,
+      "boundary": [
+        [
+          40,
+          70
+        ],
+        [
+          180,
+          70
+        ],
+        [
+          180,
+          170
+        ],
+        [
+          40,
+          170
+        ]
+      ],
+      "pos": [
+        110,
+        120
+      ]
+    },
+    {
+      "id": "room_teal",
+      "label": "Teal Room",
+      "aliases": [
+        "room_teal",
+        "room teal",
+        "Teal Room",
+        "teal room",
+        "TEAL房间"
+      ],
+      "type": "ROOM",
+      "capacity": 10,
+      "boundary": [
+        [
+          40,
+          240
+        ],
+        [
+          180,
+          240
+        ],
+        [
+          180,
+          340
+        ],
+        [
+          40,
+          340
+        ]
+      ],
+      "pos": [
+        110,
+        290
+      ]
+    },
+    {
+      "id": "room_violet",
+      "label": "Violet Room",
+      "aliases": [
+        "room_violet",
+        "room violet",
+        "Violet Room",
+        "violet room",
+        "VIOLET房间"
+      ],
+      "type": "ROOM",
+      "capacity": 10,
+      "boundary": [
+        [
+          40,
+          420
+        ],
+        [
+          180,
+          420
+        ],
+        [
+          180,
+          520
+        ],
+        [
+          40,
+          520
+        ]
+      ],
+      "pos": [
+        110,
+        470
+      ]
+    },
+    {
+      "id": "hub_left",
+      "label": "Left Hub",
+      "aliases": [
+        "hub_left",
+        "hub left",
+        "Left Hub",
+        "left hub",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 24,
+      "boundary": [
+        [
+          180,
+          150
+        ],
+        [
+          300,
+          150
+        ],
+        [
+          300,
+          430
+        ],
+        [
+          180,
+          430
+        ]
+      ],
+      "pos": [
+        240,
+        290
+      ]
+    },
+    {
+      "id": "shortcut_hall",
+      "label": "Shortcut Hall",
+      "aliases": [
+        "shortcut_hall",
+        "shortcut hall",
+        "Shortcut Hall",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          300,
+          140
+        ],
+        [
+          410,
+          140
+        ],
+        [
+          410,
+          250
+        ],
+        [
+          300,
+          250
+        ]
+      ],
+      "pos": [
+        355,
+        195
+      ]
+    },
+    {
+      "id": "bypass_lower_a",
+      "label": "Bypass A",
+      "aliases": [
+        "bypass_lower_a",
+        "bypass lower a",
+        "Bypass A",
+        "bypass a",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          300,
+          300
+        ],
+        [
+          410,
+          300
+        ],
+        [
+          410,
+          420
+        ],
+        [
+          300,
+          420
+        ]
+      ],
+      "pos": [
+        355,
+        360
+      ]
+    },
+    {
+      "id": "bypass_lower_b",
+      "label": "Bypass B",
+      "aliases": [
+        "bypass_lower_b",
+        "bypass lower b",
+        "Bypass B",
+        "bypass b",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          410,
+          300
+        ],
+        [
+          520,
+          300
+        ],
+        [
+          520,
+          420
+        ],
+        [
+          410,
+          420
+        ]
+      ],
+      "pos": [
+        465,
+        360
+      ]
+    },
+    {
+      "id": "lobby_gate",
+      "label": "Exit Lobby",
+      "aliases": [
+        "lobby_gate",
+        "lobby gate",
+        "Exit Lobby",
+        "exit lobby",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          410,
+          180
+        ],
+        [
+          520,
+          180
+        ],
+        [
+          520,
+          300
+        ],
+        [
+          410,
+          300
+        ]
+      ],
+      "pos": [
+        465,
+        240
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 15,
+      "boundary": [
+        [
+          520,
+          210
+        ],
+        [
+          690,
+          210
+        ],
+        [
+          690,
+          330
+        ],
+        [
+          520,
+          330
+        ]
+      ],
+      "pos": [
+        605,
+        270
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_orange_hub",
+      "label": "Orange Door",
+      "aliases": [
+        "edge_orange_hub",
+        "edge orange hub",
+        "Orange Door",
+        "orange door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_orange",
+      "target": "hub_left",
+      "base_weight": 214.01,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        180,
+        160
+      ],
+      "door_points": [
+        [
+          155,
+          160
+        ],
+        [
+          205,
+          160
+        ]
+      ]
+    },
+    {
+      "id": "edge_teal_hub",
+      "label": "Teal Door",
+      "aliases": [
+        "edge_teal_hub",
+        "edge teal hub",
+        "Teal Door",
+        "teal door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_teal",
+      "target": "hub_left",
+      "base_weight": 130,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        180,
+        290
+      ],
+      "door_points": [
+        [
+          180,
+          265
+        ],
+        [
+          180,
+          315
+        ]
+      ]
+    },
+    {
+      "id": "edge_violet_hub",
+      "label": "Violet Door",
+      "aliases": [
+        "edge_violet_hub",
+        "edge violet hub",
+        "Violet Door",
+        "violet door",
+        "door hub",
+        "HUB房门"
+      ],
+      "source": "room_violet",
+      "target": "hub_left",
+      "base_weight": 222.04,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        180,
+        425
+      ],
+      "door_points": [
+        [
+          155,
+          425
+        ],
+        [
+          205,
+          425
+        ]
+      ]
+    },
+    {
+      "id": "edge_hub_shortcut",
+      "label": "Hub Shortcut Door",
+      "aliases": [
+        "edge_hub_shortcut",
+        "edge hub shortcut",
+        "Hub Shortcut Door",
+        "hub shortcut door",
+        "door shortcut",
+        "SHORTCUT房门"
+      ],
+      "source": "hub_left",
+      "target": "shortcut_hall",
+      "base_weight": 149.16,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 23,
+      "portal_pos": [
+        300,
+        193.5
+      ],
+      "door_points": [
+        [
+          300,
+          182
+        ],
+        [
+          300,
+          205
+        ]
+      ]
+    },
+    {
+      "id": "edge_shortcut_lobby",
+      "label": "Shortcut Lobby Door",
+      "aliases": [
+        "edge_shortcut_lobby",
+        "edge shortcut lobby",
+        "Shortcut Lobby Door",
+        "shortcut lobby door",
+        "door lobby",
+        "LOBBY房门"
+      ],
+      "source": "shortcut_hall",
+      "target": "lobby_gate",
+      "base_weight": 118.85,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 22,
+      "portal_pos": [
+        410,
+        211
+      ],
+      "door_points": [
+        [
+          410,
+          200
+        ],
+        [
+          410,
+          222
+        ]
+      ]
+    },
+    {
+      "id": "edge_hub_bypass",
+      "label": "Hub Bypass Door",
+      "aliases": [
+        "edge_hub_bypass",
+        "edge hub bypass",
+        "Hub Bypass Door",
+        "hub bypass door",
+        "door bypass",
+        "BYPASS房门"
+      ],
+      "source": "hub_left",
+      "target": "bypass_lower_a",
+      "base_weight": 134.63,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 52,
+      "portal_pos": [
+        300,
+        366
+      ],
+      "door_points": [
+        [
+          300,
+          340
+        ],
+        [
+          300,
+          392
+        ]
+      ]
+    },
+    {
+      "id": "edge_bypass_chain",
+      "label": "Bypass Chain Door",
+      "aliases": [
+        "edge_bypass_chain",
+        "edge bypass chain",
+        "Bypass Chain Door",
+        "bypass chain door",
+        "door chain",
+        "CHAIN房门"
+      ],
+      "source": "bypass_lower_a",
+      "target": "bypass_lower_b",
+      "base_weight": 110,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 52,
+      "portal_pos": [
+        410,
+        366
+      ],
+      "door_points": [
+        [
+          410,
+          340
+        ],
+        [
+          410,
+          392
+        ]
+      ]
+    },
+    {
+      "id": "edge_bypass_lobby",
+      "label": "Bypass Lobby Door",
+      "aliases": [
+        "edge_bypass_lobby",
+        "edge bypass lobby",
+        "Bypass Lobby Door",
+        "bypass lobby door",
+        "door lobby",
+        "LOBBY房门"
+      ],
+      "source": "bypass_lower_b",
+      "target": "lobby_gate",
+      "base_weight": 120,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 44,
+      "portal_pos": [
+        464,
+        300
+      ],
+      "door_points": [
+        [
+          442,
+          300
+        ],
+        [
+          486,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "edge_lobby_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_lobby_exit",
+        "edge lobby exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "lobby_gate",
+      "target": "exit_east",
+      "base_weight": 143.18,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        520,
+        260
+      ],
+      "door_points": [
+        [
+          520,
+          230
+        ],
+        [
+          520,
+          290
+        ]
+      ]
+    }
+  ]
+}

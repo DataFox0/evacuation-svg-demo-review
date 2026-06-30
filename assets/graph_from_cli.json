@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "basic_floor",
+    "coordinate_system": "pixels",
+    "parsed_from": "D:\\Bachlor\\evac1\\maps\\basic_floor.svg",
+    "generated_by": "src/pipeline/map_parser.js"
+  },
+  "nodes": [
+    {
+      "id": "room_a",
+      "label": "Room A",
+      "aliases": [
+        "room_a",
+        "room a",
+        "Room A",
+        "a room",
+        "A房间"
+      ],
+      "type": "ROOM",
+      "capacity": 14,
+      "boundary": [
+        [
+          48,
+          72
+        ],
+        [
+          220,
+          72
+        ],
+        [
+          220,
+          190
+        ],
+        [
+          48,
+          190
+        ]
+      ],
+      "pos": [
+        134,
+        131
+      ]
+    },
+    {
+      "id": "room_b",
+      "label": "Room B",
+      "aliases": [
+        "room_b",
+        "room b",
+        "Room B",
+        "b room",
+        "B房间"
+      ],
+      "type": "ROOM",
+      "capacity": 14,
+      "boundary": [
+        [
+          48,
+          252
+        ],
+        [
+          220,
+          252
+        ],
+        [
+          220,
+          370
+        ],
+        [
+          48,
+          370
+        ]
+      ],
+      "pos": [
+        134,
+        311
+      ]
+    },
+    {
+      "id": "room_c",
+      "label": "Room C",
+      "aliases": [
+        "room_c",
+        "room c",
+        "Room C",
+        "c room",
+        "C房间"
+      ],
+      "type": "ROOM",
+      "capacity": 14,
+      "boundary": [
+        [
+          48,
+          432
+        ],
+        [
+          220,
+          432
+        ],
+        [
+          220,
+          550
+        ],
+        [
+          48,
+          550
+        ]
+      ],
+      "pos": [
+        134,
+        491
+      ]
+    },
+    {
+      "id": "hallway_main",
+      "label": "Hallway Main",
+      "aliases": [
+        "hallway_main",
+        "hallway main",
+        "Hallway Main",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 68,
+      "boundary": [
+        [
+          220,
+          40
+        ],
+        [
+          400,
+          40
+        ],
+        [
+          400,
+          570
+        ],
+        [
+          220,
+          570
+        ]
+      ],
+      "pos": [
+        310,
+        305
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Exit East",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Exit East",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 15,
+      "boundary": [
+        [
+          400,
+          242
+        ],
+        [
+          570,
+          242
+        ],
+        [
+          570,
+          368
+        ],
+        [
+          400,
+          368
+        ]
+      ],
+      "pos": [
+        485,
+        305
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_room_a_hallway",
+      "label": "Edge Room A Hallway",
+      "aliases": [
+        "edge_room_a_hallway",
+        "edge room a hallway",
+        "Edge Room A Hallway",
+        "door hallway",
+        "HALLWAY房门"
+      ],
+      "source": "room_a",
+      "target": "hallway_main",
+      "base_weight": 247.49,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 42,
+      "portal_pos": [
+        220,
+        131
+      ],
+      "door_points": [
+        [
+          220,
+          110
+        ],
+        [
+          220,
+          152
+        ]
+      ]
+    },
+    {
+      "id": "edge_room_b_hallway",
+      "label": "Edge Room B Hallway",
+      "aliases": [
+        "edge_room_b_hallway",
+        "edge room b hallway",
+        "Edge Room B Hallway",
+        "door hallway",
+        "HALLWAY房门"
+      ],
+      "source": "room_b",
+      "target": "hallway_main",
+      "base_weight": 176.1,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 42,
+      "portal_pos": [
+        220,
+        311
+      ],
+      "door_points": [
+        [
+          220,
+          290
+        ],
+        [
+          220,
+          332
+        ]
+      ]
+    },
+    {
+      "id": "edge_room_c_hallway",
+      "label": "Edge Room C Hallway",
+      "aliases": [
+        "edge_room_c_hallway",
+        "edge room c hallway",
+        "Edge Room C Hallway",
+        "door hallway",
+        "HALLWAY房门"
+      ],
+      "source": "room_c",
+      "target": "hallway_main",
+      "base_weight": 256.07,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 42,
+      "portal_pos": [
+        220,
+        491
+      ],
+      "door_points": [
+        [
+          220,
+          470
+        ],
+        [
+          220,
+          512
+        ]
+      ]
+    },
+    {
+      "id": "edge_hallway_exit",
+      "label": "Edge Hallway Exit",
+      "aliases": [
+        "edge_hallway_exit",
+        "edge hallway exit",
+        "Edge Hallway Exit",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "hallway_main",
+      "target": "exit_east",
+      "base_weight": 175,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 78,
+      "portal_pos": [
+        400,
+        305
+      ],
+      "door_points": [
+        [
+          400,
+          266
+        ],
+        [
+          400,
+          344
+        ]
+      ]
+    }
+  ]
+}

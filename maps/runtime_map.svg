@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_a" class="space room" data-label="Room A" data-aliases="room a,a room" x="48" y="72" width="172" height="118" rx="12" ry="12" />
+    <rect id="room_b" class="space room" data-label="Room B" data-aliases="room b,b room" x="48" y="252" width="172" height="118" rx="12" ry="12" />
+    <rect id="room_c" class="space room" data-label="Room C" data-aliases="room c,c room" x="48" y="432" width="172" height="118" rx="12" ry="12" />
+    <rect id="hallway_main" class="space hallway" data-label="Hallway" data-aliases="hallway,corridor,main corridor" x="220" y="40" width="180" height="530" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point,egress point" x="400" y="242" width="170" height="126" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_room_a_hallway" class="door normal" data-label="Door A" data-aliases="door a,a door,room a door" x1="220" y1="110" x2="220" y2="152" />
+    <line id="edge_room_b_hallway" class="door normal" data-label="Door B" data-aliases="door b,b door,room b door" x1="220" y1="290" x2="220" y2="332" />
+    <line id="edge_room_c_hallway" class="door normal" data-label="Door C" data-aliases="door c,c door,room c door" x1="220" y1="470" x2="220" y2="512" />
+    <line id="edge_hallway_exit" class="door normal" data-label="Exit Door" data-aliases="exit door,main exit" x1="400" y1="266" x2="400" y2="344" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Three Rooms + One Evacuation Point</text>
+    <text class="hint" x="40" y="50">Linear spine: room -> hallway -> exit</text>
+    <text class="space-label" x="134" y="131">Room A</text>
+    <text class="space-label" x="134" y="311">Room B</text>
+    <text class="space-label" x="134" y="491">Room C</text>
+    <text class="space-label" x="310" y="305">Hallway</text>
+    <text class="space-label" x="485" y="305">Evacuation Point</text>
+  </g>
+</svg>

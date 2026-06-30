@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 18px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_cyan" class="space room" data-label="Cyan Room" data-aliases="cyan room" x="40" y="60" width="120" height="90" rx="12" ry="12" />
+    <rect id="room_amber" class="space room" data-label="Amber Room" data-aliases="amber room" x="40" y="180" width="120" height="90" rx="12" ry="12" />
+    <rect id="room_olive" class="space room" data-label="Olive Room" data-aliases="olive room" x="40" y="320" width="120" height="90" rx="12" ry="12" />
+    <rect id="room_slate" class="space room" data-label="Slate Room" data-aliases="slate room" x="40" y="460" width="120" height="90" rx="12" ry="12" />
+    <rect id="west_hub" class="space hallway" data-label="West Hub" data-aliases="west hub" x="160" y="50" width="100" height="510" rx="12" ry="12" />
+    <rect id="upper_lane_a" class="space hallway" data-label="Upper Lane A" data-aliases="upper lane a" x="260" y="60" width="100" height="110" rx="12" ry="12" />
+    <rect id="upper_lane_b" class="space hallway" data-label="Upper Lane B" data-aliases="upper lane b" x="360" y="60" width="100" height="110" rx="12" ry="12" />
+    <rect id="vertical_link" class="space hallway" data-label="Vertical Link" data-aliases="vertical link,braid" x="360" y="170" width="100" height="210" rx="12" ry="12" />
+    <rect id="lower_lane_b" class="space hallway" data-label="Lower Lane B" data-aliases="lower lane b" x="360" y="380" width="100" height="120" rx="12" ry="12" />
+    <rect id="lower_lane_a" class="space hallway" data-label="Lower Lane A" data-aliases="lower lane a" x="260" y="380" width="100" height="120" rx="12" ry="12" />
+    <rect id="center_gate" class="space hallway" data-label="Center Gate" data-aliases="center gate,final gate" x="460" y="140" width="100" height="280" rx="12" ry="12" />
+    <rect id="exit_east" class="space exit" data-label="Evacuation Point" data-aliases="exit,evacuation point" x="560" y="220" width="150" height="120" rx="12" ry="12" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_cyan_hub" class="door normal" data-label="Cyan Door" data-aliases="cyan door" x1="160" y1="90" x2="160" y2="120" />
+    <line id="edge_amber_hub" class="door normal" data-label="Amber Door" data-aliases="amber door" x1="160" y1="210" x2="160" y2="240" />
+    <line id="edge_olive_hub" class="door normal" data-label="Olive Door" data-aliases="olive door" x1="160" y1="350" x2="160" y2="380" />
+    <line id="edge_slate_hub" class="door normal" data-label="Slate Door" data-aliases="slate door" x1="160" y1="490" x2="160" y2="520" />
+    <line id="edge_hub_upper_a" class="door normal" data-label="Upper Lane Door" data-aliases="upper lane door" x1="260" y1="90" x2="260" y2="120" />
+    <line id="edge_upper_chain" class="door normal" data-label="Upper Chain Door" data-aliases="upper chain door" x1="360" y1="90" x2="360" y2="120" />
+    <line id="edge_hub_lower_a" class="door normal" data-label="Lower Lane Door" data-aliases="lower lane door" x1="260" y1="420" x2="260" y2="455" />
+    <line id="edge_lower_chain" class="door normal" data-label="Lower Chain Door" data-aliases="lower chain door" x1="360" y1="420" x2="360" y2="455" />
+    <line id="edge_upper_braid" class="door normal" data-label="Upper Braid Door" data-aliases="upper braid door" x1="395" y1="170" x2="425" y2="170" />
+    <line id="edge_braid_lower" class="door normal" data-label="Lower Braid Door" data-aliases="lower braid door" x1="395" y1="380" x2="425" y2="380" />
+    <line id="edge_upper_gate" class="door normal" data-label="Upper Gate Door" data-aliases="upper gate door" x1="460" y1="135" x2="460" y2="165" />
+    <line id="edge_braid_gate" class="door normal" data-label="Center Gate Door" data-aliases="center gate door" x1="460" y1="245" x2="460" y2="305" />
+    <line id="edge_lower_gate" class="door normal" data-label="Lower Gate Door" data-aliases="lower gate door" x1="460" y1="395" x2="460" y2="420" />
+    <line id="edge_gate_exit" class="door normal" data-label="Exit Door" data-aliases="exit door" x1="560" y1="250" x2="560" y2="310" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Braided Detour</text>
+    <text class="hint" x="40" y="50">Two main corridors plus a vertical braid create several viable reroute patterns</text>
+    <text class="space-label" x="100" y="105">Cyan Room</text>
+    <text class="space-label" x="100" y="225">Amber Room</text>
+    <text class="space-label" x="100" y="365">Olive Room</text>
+    <text class="space-label" x="100" y="505">Slate Room</text>
+    <text class="space-label" x="210" y="305">West Hub</text>
+    <text class="space-label" x="310" y="115">Upper Lane A</text>
+    <text class="space-label" x="410" y="115">Upper Lane B</text>
+    <text class="space-label" x="410" y="275">Vertical Link</text>
+    <text class="space-label" x="410" y="440">Lower Lane B</text>
+    <text class="space-label" x="310" y="440">Lower Lane A</text>
+    <text class="space-label" x="510" y="280">Center Gate</text>
+    <text class="space-label" x="635" y="280">Evacuation Point</text>
+  </g>
+</svg>

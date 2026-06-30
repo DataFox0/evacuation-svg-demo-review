@@ -1,0 +1,535 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "manual_office",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/manual_office.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "manual_office",
+      "name": "Manual Office",
+      "description": "A hand-authored office layout used to test the same standardized SVG contract outside the generator.",
+      "examples": [
+        {
+          "label": "Block Main Exit Door",
+          "command": "block main exit door"
+        },
+        {
+          "label": "Slow East Link Door",
+          "command": "slow east link door"
+        },
+        {
+          "label": "Spawn 4 in Lab",
+          "command": "spawn 4 lab"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_admin",
+      "label": "Admin Office",
+      "aliases": [
+        "room_admin",
+        "room admin",
+        "Admin Office",
+        "admin office",
+        "admin room",
+        "ADMIN房间",
+        "admin",
+        "office a"
+      ],
+      "type": "ROOM",
+      "capacity": 12,
+      "boundary": [
+        [
+          50,
+          70
+        ],
+        [
+          200,
+          70
+        ],
+        [
+          200,
+          180
+        ],
+        [
+          50,
+          180
+        ]
+      ],
+      "pos": [
+        125,
+        125
+      ]
+    },
+    {
+      "id": "room_lab",
+      "label": "Lab Studio",
+      "aliases": [
+        "room_lab",
+        "room lab",
+        "Lab Studio",
+        "lab studio",
+        "lab room",
+        "LAB房间",
+        "lab",
+        "laboratory",
+        "studio"
+      ],
+      "type": "ROOM",
+      "capacity": 14,
+      "boundary": [
+        [
+          50,
+          240
+        ],
+        [
+          200,
+          240
+        ],
+        [
+          200,
+          370
+        ],
+        [
+          50,
+          370
+        ]
+      ],
+      "pos": [
+        125,
+        305
+      ]
+    },
+    {
+      "id": "room_storage",
+      "label": "Storage",
+      "aliases": [
+        "room_storage",
+        "room storage",
+        "Storage",
+        "storage",
+        "storage room",
+        "STORAGE房间",
+        "store room"
+      ],
+      "type": "ROOM",
+      "capacity": 12,
+      "boundary": [
+        [
+          50,
+          430
+        ],
+        [
+          200,
+          430
+        ],
+        [
+          200,
+          540
+        ],
+        [
+          50,
+          540
+        ]
+      ],
+      "pos": [
+        125,
+        485
+      ]
+    },
+    {
+      "id": "hallway_main",
+      "label": "Main Hall",
+      "aliases": [
+        "hallway_main",
+        "hallway main",
+        "Main Hall",
+        "main hall",
+        "hallway",
+        "corridor",
+        "走廊",
+        "central corridor"
+      ],
+      "type": "HALLWAY",
+      "capacity": 66,
+      "boundary": [
+        [
+          200,
+          50
+        ],
+        [
+          380,
+          50
+        ],
+        [
+          380,
+          560
+        ],
+        [
+          200,
+          560
+        ]
+      ],
+      "pos": [
+        290,
+        305
+      ]
+    },
+    {
+      "id": "room_meeting",
+      "label": "Meeting Room",
+      "aliases": [
+        "room_meeting",
+        "room meeting",
+        "Meeting Room",
+        "meeting room",
+        "MEETING房间",
+        "meeting",
+        "seminar room"
+      ],
+      "type": "ROOM",
+      "capacity": 13,
+      "boundary": [
+        [
+          380,
+          90
+        ],
+        [
+          525,
+          90
+        ],
+        [
+          525,
+          220
+        ],
+        [
+          380,
+          220
+        ]
+      ],
+      "pos": [
+        452.5,
+        155
+      ]
+    },
+    {
+      "id": "hallway_east",
+      "label": "East Link",
+      "aliases": [
+        "hallway_east",
+        "hallway east",
+        "East Link",
+        "east link",
+        "hallway",
+        "corridor",
+        "走廊",
+        "east corridor",
+        "side corridor"
+      ],
+      "type": "HALLWAY",
+      "capacity": 19,
+      "boundary": [
+        [
+          380,
+          250
+        ],
+        [
+          525,
+          250
+        ],
+        [
+          525,
+          430
+        ],
+        [
+          380,
+          430
+        ]
+      ],
+      "pos": [
+        452.5,
+        340
+      ]
+    },
+    {
+      "id": "exit_south",
+      "label": "South Exit",
+      "aliases": [
+        "exit_south",
+        "exit south",
+        "South Exit",
+        "south exit",
+        "exit",
+        "出口",
+        "疏散点",
+        "evacuation point"
+      ],
+      "type": "EXIT",
+      "capacity": 14,
+      "boundary": [
+        [
+          380,
+          430
+        ],
+        [
+          560,
+          430
+        ],
+        [
+          560,
+          540
+        ],
+        [
+          380,
+          540
+        ]
+      ],
+      "pos": [
+        470,
+        485
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_admin_hall",
+      "label": "Admin Door",
+      "aliases": [
+        "edge_admin_hall",
+        "edge admin hall",
+        "Admin Door",
+        "admin door",
+        "door hall",
+        "HALL房门",
+        "office door"
+      ],
+      "source": "room_admin",
+      "target": "hallway_main",
+      "base_weight": 244.18,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 45,
+      "portal_pos": [
+        200,
+        132.5
+      ],
+      "door_points": [
+        [
+          200,
+          110
+        ],
+        [
+          200,
+          155
+        ]
+      ]
+    },
+    {
+      "id": "edge_lab_hall",
+      "label": "Lab Door",
+      "aliases": [
+        "edge_lab_hall",
+        "edge lab hall",
+        "Lab Door",
+        "lab door",
+        "door hall",
+        "HALL房门",
+        "studio door"
+      ],
+      "source": "room_lab",
+      "target": "hallway_main",
+      "base_weight": 165,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 55,
+      "portal_pos": [
+        200,
+        312.5
+      ],
+      "door_points": [
+        [
+          200,
+          285
+        ],
+        [
+          200,
+          340
+        ]
+      ]
+    },
+    {
+      "id": "edge_storage_hall",
+      "label": "Storage Door",
+      "aliases": [
+        "edge_storage_hall",
+        "edge storage hall",
+        "Storage Door",
+        "storage door",
+        "door hall",
+        "HALL房门",
+        "store door"
+      ],
+      "source": "room_storage",
+      "target": "hallway_main",
+      "base_weight": 244.18,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        200,
+        490
+      ],
+      "door_points": [
+        [
+          200,
+          465
+        ],
+        [
+          200,
+          515
+        ]
+      ]
+    },
+    {
+      "id": "edge_hall_meeting",
+      "label": "Meeting Door",
+      "aliases": [
+        "edge_hall_meeting",
+        "edge hall meeting",
+        "Meeting Door",
+        "meeting door",
+        "door meeting",
+        "MEETING房门",
+        "seminar door"
+      ],
+      "source": "hallway_main",
+      "target": "room_meeting",
+      "base_weight": 221.15,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 55,
+      "portal_pos": [
+        380,
+        152.5
+      ],
+      "door_points": [
+        [
+          380,
+          125
+        ],
+        [
+          380,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "edge_hall_east",
+      "label": "East Link Door",
+      "aliases": [
+        "edge_hall_east",
+        "edge hall east",
+        "East Link Door",
+        "east link door",
+        "door east",
+        "EAST房门",
+        "east corridor door"
+      ],
+      "source": "hallway_main",
+      "target": "hallway_east",
+      "base_weight": 166.23,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        380,
+        320
+      ],
+      "door_points": [
+        [
+          380,
+          290
+        ],
+        [
+          380,
+          350
+        ]
+      ]
+    },
+    {
+      "id": "edge_east_exit",
+      "label": "East Exit Door",
+      "aliases": [
+        "edge_east_exit",
+        "edge east exit",
+        "East Exit Door",
+        "east exit door",
+        "door exit",
+        "EXIT房门",
+        "side exit door"
+      ],
+      "source": "hallway_east",
+      "target": "exit_south",
+      "base_weight": 146.05,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 80,
+      "portal_pos": [
+        450,
+        430
+      ],
+      "door_points": [
+        [
+          410,
+          430
+        ],
+        [
+          490,
+          430
+        ]
+      ]
+    },
+    {
+      "id": "edge_main_exit",
+      "label": "Main Exit Door",
+      "aliases": [
+        "edge_main_exit",
+        "edge main exit",
+        "Main Exit Door",
+        "main exit door",
+        "door exit",
+        "EXIT房门",
+        "south exit door"
+      ],
+      "source": "hallway_main",
+      "target": "exit_south",
+      "base_weight": 254.56,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        380,
+        485
+      ],
+      "door_points": [
+        [
+          380,
+          455
+        ],
+        [
+          380,
+          515
+        ]
+      ]
+    }
+  ]
+}

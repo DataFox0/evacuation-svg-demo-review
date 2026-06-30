@@ -1,0 +1,228 @@
+[
+  {
+    "id": "three_room_spine",
+    "name": "Three-Room Spine",
+    "description": "Three rooms connect to one main corridor and a single evacuation point.",
+    "svgPath": "/maps/three_room_spine.svg",
+    "graphPath": "/assets/three_room_spine.json",
+    "examples": [
+      {
+        "label": "Block Door B",
+        "command": "block door b"
+      },
+      {
+        "label": "Slow Door C",
+        "command": "slow door c"
+      },
+      {
+        "label": "Spawn 4 in Room A",
+        "command": "spawn 4 room_a"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "double_corridor_merge",
+    "name": "Double Corridor Merge",
+    "description": "Upper and lower corridors merge into one middle zone before the exit.",
+    "svgPath": "/maps/double_corridor_merge.svg",
+    "graphPath": "/assets/double_corridor_merge.json",
+    "examples": [
+      {
+        "label": "Block Upper Merge Door",
+        "command": "block upper merge door"
+      },
+      {
+        "label": "Slow Lower Merge Door",
+        "command": "slow lower merge door"
+      },
+      {
+        "label": "Spawn 5 in Alpha",
+        "command": "spawn 5 room_alpha"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "cross_hub",
+    "name": "Cross Hub",
+    "description": "Several rooms converge into a cross-shaped central hub before egress.",
+    "svgPath": "/maps/cross_hub.svg",
+    "graphPath": "/assets/cross_hub.json",
+    "examples": [
+      {
+        "label": "Block North Hub Door",
+        "command": "block north hub door"
+      },
+      {
+        "label": "Slow West Hub Door",
+        "command": "slow west hub door"
+      },
+      {
+        "label": "Spawn 3 in Archive",
+        "command": "spawn 3 room_archive"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "bottleneck_bypass",
+    "name": "Bottleneck Bypass",
+    "description": "The shortest route is narrower; under heavy flow, agents shift to a longer but wider bypass.",
+    "svgPath": "/maps/bottleneck_bypass.svg",
+    "graphPath": "/assets/bottleneck_bypass.json",
+    "examples": [
+      {
+        "label": "Increase Congestion",
+        "command": "spawn 8 room_orange"
+      },
+      {
+        "label": "Block Shortcut Lobby Door",
+        "command": "block shortcut lobby door"
+      },
+      {
+        "label": "Slow Exit Door",
+        "command": "slow exit door"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "zigzag_escape",
+    "name": "Zigzag Escape",
+    "description": "A zigzag corridor requires repeated portal turns before agents can evacuate.",
+    "svgPath": "/maps/zigzag_escape.svg",
+    "graphPath": "/assets/zigzag_escape.json",
+    "examples": [
+      {
+        "label": "Block Middle Connector",
+        "command": "block middle connector door"
+      },
+      {
+        "label": "Slow Red Room Door",
+        "command": "slow red room door"
+      },
+      {
+        "label": "Spawn 4 in Green",
+        "command": "spawn 4 room_green"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "atrium_ring",
+    "name": "Atrium Ring",
+    "description": "Three corridor bands compete between a narrow center cut and two wider ring detours.",
+    "svgPath": "/maps/atrium_ring.svg",
+    "graphPath": "/assets/atrium_ring.json",
+    "examples": [
+      {
+        "label": "Block Center Cut",
+        "command": "block center cut door"
+      },
+      {
+        "label": "Slow North Ring",
+        "command": "slow north ring door"
+      },
+      {
+        "label": "Spawn West",
+        "command": "spawn 4 room_mid"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "braided_detour",
+    "name": "Braided Detour",
+    "description": "Upper and lower lanes can cross through a central braid before the final gate.",
+    "svgPath": "/maps/braided_detour.svg",
+    "graphPath": "/assets/braided_detour.json",
+    "examples": [
+      {
+        "label": "Block Upper Lane",
+        "command": "block upper lane door"
+      },
+      {
+        "label": "Slow Center Gate",
+        "command": "slow center gate door"
+      },
+      {
+        "label": "Spawn Cyan",
+        "command": "spawn 3 room_cyan"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "asymmetric_cascade",
+    "name": "Asymmetric Cascade",
+    "description": "An irregular network with a narrow center pinch, an upper gallery, and a longer lower service bypass.",
+    "svgPath": "/maps/asymmetric_cascade.svg",
+    "graphPath": "/assets/asymmetric_cascade.json",
+    "examples": [
+      {
+        "label": "Block Center Pinch",
+        "command": "block center pinch door"
+      },
+      {
+        "label": "Slow Loading Link",
+        "command": "slow loading atrium door"
+      },
+      {
+        "label": "Spawn Ops",
+        "command": "spawn 4 room_ops"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ]
+  },
+  {
+    "id": "manual_office",
+    "name": "Manual Office",
+    "description": "A hand-authored office layout used to test the same standardized SVG contract outside the generator.",
+    "svgPath": "/maps/manual_office.svg",
+    "graphPath": "/assets/manual_office.json",
+    "examples": [
+      {
+        "label": "Block Main Exit Door",
+        "command": "block main exit door"
+      },
+      {
+        "label": "Slow East Link Door",
+        "command": "slow east link door"
+      },
+      {
+        "label": "Spawn 4 in Lab",
+        "command": "spawn 4 lab"
+      },
+      {
+        "label": "Reset",
+        "command": "reset"
+      }
+    ],
+    "authored": "manual"
+  }
+]

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="760" height="620" viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #f4efe6; }
+      .room { fill: #dfe7ee; stroke: #263746; stroke-width: 4; }
+      .hallway { fill: #efe4c8; stroke: #263746; stroke-width: 4; }
+      .exit { fill: #ccead3; stroke: #1b5e3f; stroke-width: 4; }
+      .door { stroke-width: 10; stroke-linecap: round; }
+      .door.normal { stroke: #2d7a54; }
+      .door.slow { stroke: #c58a24; }
+      .door.blocked { stroke: #b64034; }
+      .space-label {
+        fill: #18232c;
+        font-size: 17px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+      .title {
+        fill: #18232c;
+        font-size: 22px;
+        font-family: Bahnschrift, "Trebuchet MS", "Segoe UI", sans-serif;
+        font-weight: 800;
+      }
+      .hint {
+        fill: #4d5a63;
+        font-size: 13px;
+        font-family: Consolas, "Lucida Console", monospace;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="760" height="620" rx="24" ry="24" />
+
+  <g id="layer_spaces">
+    <rect id="room_admin" class="space room" data-label="Admin Office" data-aliases="admin,admin office,office a" x="50" y="70" width="150" height="110" rx="10" ry="10" />
+    <rect id="room_lab" class="space room" data-label="Lab Studio" data-aliases="lab,laboratory,studio" x="50" y="240" width="150" height="130" rx="10" ry="10" />
+    <rect id="room_storage" class="space room" data-label="Storage" data-aliases="storage,store room" x="50" y="430" width="150" height="110" rx="10" ry="10" />
+    <rect id="hallway_main" class="space hallway" data-label="Main Hall" data-aliases="main hall,central corridor,hallway" x="200" y="50" width="180" height="510" rx="10" ry="10" />
+    <rect id="room_meeting" class="space room" data-label="Meeting Room" data-aliases="meeting,meeting room,seminar room" x="380" y="90" width="145" height="130" rx="10" ry="10" />
+    <rect id="hallway_east" class="space hallway" data-label="East Link" data-aliases="east link,east corridor,side corridor" x="380" y="250" width="145" height="180" rx="10" ry="10" />
+    <rect id="exit_south" class="space exit" data-label="South Exit" data-aliases="south exit,exit,evacuation point" x="380" y="430" width="180" height="110" rx="10" ry="10" />
+  </g>
+
+  <g id="layer_doors">
+    <line id="edge_admin_hall" class="door normal" data-label="Admin Door" data-aliases="admin door,office door" x1="200" y1="110" x2="200" y2="155" />
+    <line id="edge_lab_hall" class="door normal" data-label="Lab Door" data-aliases="lab door,studio door" x1="200" y1="285" x2="200" y2="340" />
+    <line id="edge_storage_hall" class="door normal" data-label="Storage Door" data-aliases="storage door,store door" x1="200" y1="465" x2="200" y2="515" />
+    <line id="edge_hall_meeting" class="door normal" data-label="Meeting Door" data-aliases="meeting door,seminar door" x1="380" y1="125" x2="380" y2="180" />
+    <line id="edge_hall_east" class="door normal" data-label="East Link Door" data-aliases="east link door,east corridor door" x1="380" y1="290" x2="380" y2="350" />
+    <line id="edge_east_exit" class="door normal" data-label="East Exit Door" data-aliases="east exit door,side exit door" x1="410" y1="430" x2="490" y2="430" />
+    <line id="edge_main_exit" class="door normal" data-label="Main Exit Door" data-aliases="main exit door,south exit door" x1="380" y1="455" x2="380" y2="515" />
+  </g>
+
+  <g id="layer_labels">
+    <text class="title" x="40" y="28">Manual Office Test Map</text>
+    <text class="hint" x="40" y="50">Hand-authored SVG following the same layer and metadata contract</text>
+    <text class="space-label" x="125" y="125">Admin</text>
+    <text class="space-label" x="125" y="305">Lab</text>
+    <text class="space-label" x="125" y="485">Storage</text>
+    <text class="space-label" x="290" y="305">Main Hall</text>
+    <text class="space-label" x="452" y="155">Meeting</text>
+    <text class="space-label" x="452" y="340">East Link</text>
+    <text class="space-label" x="470" y="485">South Exit</text>
+  </g>
+</svg>

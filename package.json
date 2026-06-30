@@ -1,0 +1,14 @@
+{
+  "name": "evacuation-svg-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:assets": "node src/pipeline/build_demo_assets.js",
+    "eval": "node scripts/evaluate.js",
+    "parse:svg": "node src/pipeline/map_parser.js --input maps/basic_floor.svg --output assets/graph.json",
+    "parse:runtime": "node src/pipeline/map_parser.js --input maps/runtime_map.svg --output assets/runtime_graph.json",
+    "start": "node src/server.js",
+    "test:intents": "node scripts/test_intents.js",
+    "verify": "node scripts/verify.js"
+  }
+}

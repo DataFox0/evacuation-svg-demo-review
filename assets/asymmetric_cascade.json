@@ -1,0 +1,1124 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "asymmetric_cascade",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/asymmetric_cascade.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "asymmetric_cascade",
+      "name": "Asymmetric Cascade",
+      "description": "An irregular network with a narrow center pinch, an upper gallery, and a longer lower service bypass.",
+      "examples": [
+        {
+          "label": "Block Center Pinch",
+          "command": "block center pinch door"
+        },
+        {
+          "label": "Slow Loading Link",
+          "command": "slow loading atrium door"
+        },
+        {
+          "label": "Spawn Ops",
+          "command": "spawn 4 room_ops"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": [
+        {
+          "nodeId": "room_archive",
+          "count": 6
+        },
+        {
+          "nodeId": "room_design",
+          "count": 5
+        },
+        {
+          "nodeId": "room_ops",
+          "count": 7
+        },
+        {
+          "nodeId": "room_studio",
+          "count": 4
+        },
+        {
+          "nodeId": "room_lab",
+          "count": 5
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_archive",
+      "label": "Archive",
+      "aliases": [
+        "room_archive",
+        "room archive",
+        "Archive",
+        "archive",
+        "archive room",
+        "ARCHIVE房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          36,
+          52
+        ],
+        [
+          154,
+          52
+        ],
+        [
+          154,
+          144
+        ],
+        [
+          36,
+          144
+        ]
+      ],
+      "pos": [
+        95,
+        98
+      ]
+    },
+    {
+      "id": "room_design",
+      "label": "Design",
+      "aliases": [
+        "room_design",
+        "room design",
+        "Design",
+        "design",
+        "design room",
+        "DESIGN房间"
+      ],
+      "type": "ROOM",
+      "capacity": 9,
+      "boundary": [
+        [
+          36,
+          195
+        ],
+        [
+          154,
+          195
+        ],
+        [
+          154,
+          297
+        ],
+        [
+          36,
+          297
+        ]
+      ],
+      "pos": [
+        95,
+        246
+      ]
+    },
+    {
+      "id": "room_ops",
+      "label": "Operations",
+      "aliases": [
+        "room_ops",
+        "room ops",
+        "Operations",
+        "operations",
+        "ops room",
+        "OPS房间",
+        "operations room"
+      ],
+      "type": "ROOM",
+      "capacity": 9,
+      "boundary": [
+        [
+          36,
+          430
+        ],
+        [
+          154,
+          430
+        ],
+        [
+          154,
+          532
+        ],
+        [
+          36,
+          532
+        ]
+      ],
+      "pos": [
+        95,
+        481
+      ]
+    },
+    {
+      "id": "west_spine",
+      "label": "West Spine",
+      "aliases": [
+        "west_spine",
+        "west spine",
+        "West Spine",
+        "hallway",
+        "corridor",
+        "走廊",
+        "main west hall"
+      ],
+      "type": "HALLWAY",
+      "capacity": 36,
+      "boundary": [
+        [
+          154,
+          72
+        ],
+        [
+          262,
+          72
+        ],
+        [
+          262,
+          542
+        ],
+        [
+          154,
+          542
+        ]
+      ],
+      "pos": [
+        208,
+        307
+      ]
+    },
+    {
+      "id": "north_gallery",
+      "label": "North Gallery",
+      "aliases": [
+        "north_gallery",
+        "north gallery",
+        "North Gallery",
+        "hallway",
+        "corridor",
+        "走廊",
+        "upper gallery"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          262,
+          60
+        ],
+        [
+          392,
+          60
+        ],
+        [
+          392,
+          152
+        ],
+        [
+          262,
+          152
+        ]
+      ],
+      "pos": [
+        327,
+        106
+      ]
+    },
+    {
+      "id": "upper_ramp",
+      "label": "Upper Ramp",
+      "aliases": [
+        "upper_ramp",
+        "upper ramp",
+        "Upper Ramp",
+        "hallway",
+        "corridor",
+        "走廊",
+        "ramp"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          392,
+          44
+        ],
+        [
+          492,
+          44
+        ],
+        [
+          492,
+          170
+        ],
+        [
+          392,
+          170
+        ]
+      ],
+      "pos": [
+        442,
+        107
+      ]
+    },
+    {
+      "id": "pinch_bridge",
+      "label": "Center Pinch",
+      "aliases": [
+        "pinch_bridge",
+        "pinch bridge",
+        "Center Pinch",
+        "center pinch",
+        "hallway",
+        "corridor",
+        "走廊"
+      ],
+      "type": "HALLWAY",
+      "capacity": 6,
+      "boundary": [
+        [
+          262,
+          220
+        ],
+        [
+          372,
+          220
+        ],
+        [
+          372,
+          290
+        ],
+        [
+          262,
+          290
+        ]
+      ],
+      "pos": [
+        317,
+        255
+      ]
+    },
+    {
+      "id": "side_court",
+      "label": "Side Court",
+      "aliases": [
+        "side_court",
+        "side court",
+        "Side Court",
+        "hallway",
+        "corridor",
+        "走廊",
+        "court"
+      ],
+      "type": "HALLWAY",
+      "capacity": 10,
+      "boundary": [
+        [
+          372,
+          190
+        ],
+        [
+          492,
+          190
+        ],
+        [
+          492,
+          310
+        ],
+        [
+          372,
+          310
+        ]
+      ],
+      "pos": [
+        432,
+        250
+      ]
+    },
+    {
+      "id": "service_drop",
+      "label": "Service Drop",
+      "aliases": [
+        "service_drop",
+        "service drop",
+        "Service Drop",
+        "hallway",
+        "corridor",
+        "走廊",
+        "drop shaft"
+      ],
+      "type": "HALLWAY",
+      "capacity": 7,
+      "boundary": [
+        [
+          340,
+          310
+        ],
+        [
+          420,
+          310
+        ],
+        [
+          420,
+          440
+        ],
+        [
+          340,
+          440
+        ]
+      ],
+      "pos": [
+        380,
+        375
+      ]
+    },
+    {
+      "id": "south_loop",
+      "label": "South Loop",
+      "aliases": [
+        "south_loop",
+        "south loop",
+        "South Loop",
+        "hallway",
+        "corridor",
+        "走廊",
+        "lower loop"
+      ],
+      "type": "HALLWAY",
+      "capacity": 11,
+      "boundary": [
+        [
+          180,
+          440
+        ],
+        [
+          340,
+          440
+        ],
+        [
+          340,
+          532
+        ],
+        [
+          180,
+          532
+        ]
+      ],
+      "pos": [
+        260,
+        486
+      ]
+    },
+    {
+      "id": "loading_lane",
+      "label": "Loading Lane",
+      "aliases": [
+        "loading_lane",
+        "loading lane",
+        "Loading Lane",
+        "hallway",
+        "corridor",
+        "走廊",
+        "service lane"
+      ],
+      "type": "HALLWAY",
+      "capacity": 13,
+      "boundary": [
+        [
+          420,
+          400
+        ],
+        [
+          570,
+          400
+        ],
+        [
+          570,
+          520
+        ],
+        [
+          420,
+          520
+        ]
+      ],
+      "pos": [
+        495,
+        460
+      ]
+    },
+    {
+      "id": "room_studio",
+      "label": "Studio",
+      "aliases": [
+        "room_studio",
+        "room studio",
+        "Studio",
+        "studio",
+        "studio room",
+        "STUDIO房间"
+      ],
+      "type": "ROOM",
+      "capacity": 10,
+      "boundary": [
+        [
+          492,
+          20
+        ],
+        [
+          642,
+          20
+        ],
+        [
+          642,
+          110
+        ],
+        [
+          492,
+          110
+        ]
+      ],
+      "pos": [
+        567,
+        65
+      ]
+    },
+    {
+      "id": "room_lab",
+      "label": "Lab",
+      "aliases": [
+        "room_lab",
+        "room lab",
+        "Lab",
+        "lab",
+        "lab room",
+        "LAB房间"
+      ],
+      "type": "ROOM",
+      "capacity": 8,
+      "boundary": [
+        [
+          570,
+          430
+        ],
+        [
+          700,
+          430
+        ],
+        [
+          700,
+          520
+        ],
+        [
+          570,
+          520
+        ]
+      ],
+      "pos": [
+        635,
+        475
+      ]
+    },
+    {
+      "id": "east_atrium",
+      "label": "East Atrium",
+      "aliases": [
+        "east_atrium",
+        "east atrium",
+        "East Atrium",
+        "hallway",
+        "corridor",
+        "走廊",
+        "atrium"
+      ],
+      "type": "HALLWAY",
+      "capacity": 26,
+      "boundary": [
+        [
+          492,
+          150
+        ],
+        [
+          630,
+          150
+        ],
+        [
+          630,
+          410
+        ],
+        [
+          492,
+          410
+        ]
+      ],
+      "pos": [
+        561,
+        280
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 8,
+      "boundary": [
+        [
+          630,
+          230
+        ],
+        [
+          720,
+          230
+        ],
+        [
+          720,
+          350
+        ],
+        [
+          630,
+          350
+        ]
+      ],
+      "pos": [
+        675,
+        290
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_archive_spine",
+      "label": "Archive Door",
+      "aliases": [
+        "edge_archive_spine",
+        "edge archive spine",
+        "Archive Door",
+        "archive door",
+        "door spine",
+        "SPINE房门"
+      ],
+      "source": "room_archive",
+      "target": "west_spine",
+      "base_weight": 237.59,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        154,
+        101
+      ],
+      "door_points": [
+        [
+          154,
+          86
+        ],
+        [
+          154,
+          116
+        ]
+      ]
+    },
+    {
+      "id": "edge_design_spine",
+      "label": "Design Door",
+      "aliases": [
+        "edge_design_spine",
+        "edge design spine",
+        "Design Door",
+        "design door",
+        "door spine",
+        "SPINE房门"
+      ],
+      "source": "room_design",
+      "target": "west_spine",
+      "base_weight": 128.41,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 36,
+      "portal_pos": [
+        154,
+        246
+      ],
+      "door_points": [
+        [
+          154,
+          228
+        ],
+        [
+          154,
+          264
+        ]
+      ]
+    },
+    {
+      "id": "edge_ops_spine",
+      "label": "Operations Door",
+      "aliases": [
+        "edge_ops_spine",
+        "edge ops spine",
+        "Operations Door",
+        "operations door",
+        "door spine",
+        "SPINE房门",
+        "ops door"
+      ],
+      "source": "room_ops",
+      "target": "west_spine",
+      "base_weight": 207.47,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 38,
+      "portal_pos": [
+        154,
+        481
+      ],
+      "door_points": [
+        [
+          154,
+          462
+        ],
+        [
+          154,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "edge_studio_ramp",
+      "label": "Studio Door",
+      "aliases": [
+        "edge_studio_ramp",
+        "edge studio ramp",
+        "Studio Door",
+        "studio door",
+        "door ramp",
+        "RAMP房门"
+      ],
+      "source": "upper_ramp",
+      "target": "room_studio",
+      "base_weight": 131.87,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 34,
+      "portal_pos": [
+        492,
+        79
+      ],
+      "door_points": [
+        [
+          492,
+          62
+        ],
+        [
+          492,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "edge_lab_loading",
+      "label": "Lab Door",
+      "aliases": [
+        "edge_lab_loading",
+        "edge lab loading",
+        "Lab Door",
+        "lab door",
+        "door loading",
+        "LOADING房门"
+      ],
+      "source": "loading_lane",
+      "target": "room_lab",
+      "base_weight": 140.8,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 40,
+      "portal_pos": [
+        570,
+        470
+      ],
+      "door_points": [
+        [
+          570,
+          450
+        ],
+        [
+          570,
+          490
+        ]
+      ]
+    },
+    {
+      "id": "edge_spine_north",
+      "label": "Spine North Door",
+      "aliases": [
+        "edge_spine_north",
+        "edge spine north",
+        "Spine North Door",
+        "spine north door",
+        "door north",
+        "NORTH房门"
+      ],
+      "source": "west_spine",
+      "target": "north_gallery",
+      "base_weight": 233.59,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 34,
+      "portal_pos": [
+        262,
+        109
+      ],
+      "door_points": [
+        [
+          262,
+          92
+        ],
+        [
+          262,
+          126
+        ]
+      ]
+    },
+    {
+      "id": "edge_spine_pinch",
+      "label": "Center Pinch Door",
+      "aliases": [
+        "edge_spine_pinch",
+        "edge spine pinch",
+        "Center Pinch Door",
+        "center pinch door",
+        "door pinch",
+        "PINCH房门",
+        "pinch door"
+      ],
+      "source": "west_spine",
+      "target": "pinch_bridge",
+      "base_weight": 120.77,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 14,
+      "portal_pos": [
+        262,
+        245
+      ],
+      "door_points": [
+        [
+          262,
+          238
+        ],
+        [
+          262,
+          252
+        ]
+      ]
+    },
+    {
+      "id": "edge_spine_south",
+      "label": "Spine South Door",
+      "aliases": [
+        "edge_spine_south",
+        "edge spine south",
+        "Spine South Door",
+        "spine south door",
+        "door south",
+        "SOUTH房门"
+      ],
+      "source": "west_spine",
+      "target": "south_loop",
+      "base_weight": 186.4,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 40,
+      "portal_pos": [
+        262,
+        480
+      ],
+      "door_points": [
+        [
+          262,
+          460
+        ],
+        [
+          262,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "edge_north_ramp",
+      "label": "North Ramp Door",
+      "aliases": [
+        "edge_north_ramp",
+        "edge north ramp",
+        "North Ramp Door",
+        "north ramp door",
+        "door ramp",
+        "RAMP房门"
+      ],
+      "source": "north_gallery",
+      "target": "upper_ramp",
+      "base_weight": 115,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 32,
+      "portal_pos": [
+        392,
+        104
+      ],
+      "door_points": [
+        [
+          392,
+          88
+        ],
+        [
+          392,
+          120
+        ]
+      ]
+    },
+    {
+      "id": "edge_ramp_atrium",
+      "label": "Ramp Atrium Door",
+      "aliases": [
+        "edge_ramp_atrium",
+        "edge ramp atrium",
+        "Ramp Atrium Door",
+        "ramp atrium door",
+        "door atrium",
+        "ATRIUM房门"
+      ],
+      "source": "upper_ramp",
+      "target": "east_atrium",
+      "base_weight": 209.98,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 30,
+      "portal_pos": [
+        492,
+        165
+      ],
+      "door_points": [
+        [
+          492,
+          150
+        ],
+        [
+          492,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "edge_pinch_side",
+      "label": "Pinch Side Door",
+      "aliases": [
+        "edge_pinch_side",
+        "edge pinch side",
+        "Pinch Side Door",
+        "pinch side door",
+        "door side",
+        "SIDE房门"
+      ],
+      "source": "pinch_bridge",
+      "target": "side_court",
+      "base_weight": 115.11,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 18,
+      "portal_pos": [
+        372,
+        245
+      ],
+      "door_points": [
+        [
+          372,
+          236
+        ],
+        [
+          372,
+          254
+        ]
+      ]
+    },
+    {
+      "id": "edge_side_atrium",
+      "label": "Side Atrium Door",
+      "aliases": [
+        "edge_side_atrium",
+        "edge side atrium",
+        "Side Atrium Door",
+        "side atrium door",
+        "door atrium",
+        "ATRIUM房门"
+      ],
+      "source": "side_court",
+      "target": "east_atrium",
+      "base_weight": 132.44,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 50,
+      "portal_pos": [
+        492,
+        253
+      ],
+      "door_points": [
+        [
+          492,
+          228
+        ],
+        [
+          492,
+          278
+        ]
+      ]
+    },
+    {
+      "id": "edge_side_drop",
+      "label": "Side Drop Door",
+      "aliases": [
+        "edge_side_drop",
+        "edge side drop",
+        "Side Drop Door",
+        "side drop door",
+        "door drop",
+        "DROP房门"
+      ],
+      "source": "side_court",
+      "target": "service_drop",
+      "base_weight": 135.38,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 32,
+      "portal_pos": [
+        396,
+        310
+      ],
+      "door_points": [
+        [
+          380,
+          310
+        ],
+        [
+          412,
+          310
+        ]
+      ]
+    },
+    {
+      "id": "edge_drop_loading",
+      "label": "Drop Loading Door",
+      "aliases": [
+        "edge_drop_loading",
+        "edge drop loading",
+        "Drop Loading Door",
+        "drop loading door",
+        "door loading",
+        "LOADING房门"
+      ],
+      "source": "service_drop",
+      "target": "loading_lane",
+      "base_weight": 143,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 28,
+      "portal_pos": [
+        420,
+        420
+      ],
+      "door_points": [
+        [
+          420,
+          406
+        ],
+        [
+          420,
+          434
+        ]
+      ]
+    },
+    {
+      "id": "edge_loading_atrium",
+      "label": "Loading Atrium Door",
+      "aliases": [
+        "edge_loading_atrium",
+        "edge loading atrium",
+        "Loading Atrium Door",
+        "loading atrium door",
+        "door atrium",
+        "ATRIUM房门"
+      ],
+      "source": "loading_lane",
+      "target": "east_atrium",
+      "base_weight": 191.72,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 28,
+      "portal_pos": [
+        534,
+        400
+      ],
+      "door_points": [
+        [
+          520,
+          400
+        ],
+        [
+          548,
+          400
+        ]
+      ]
+    },
+    {
+      "id": "edge_atrium_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_atrium_exit",
+        "edge atrium exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "east_atrium",
+      "target": "exit_east",
+      "base_weight": 114.44,
+      "capacity": 4,
+      "status": "NORMAL",
+      "width": 70,
+      "portal_pos": [
+        630,
+        285
+      ],
+      "door_points": [
+        [
+          630,
+          250
+        ],
+        [
+          630,
+          320
+        ]
+      ]
+    }
+  ]
+}

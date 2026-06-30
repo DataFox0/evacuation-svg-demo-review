@@ -1,0 +1,776 @@
+{
+  "metadata": {
+    "width": 760,
+    "height": 620,
+    "name": "atrium_ring",
+    "coordinate_system": "pixels",
+    "parsed_from": "maps/atrium_ring.svg",
+    "generated_by": "src/pipeline/map_parser.js",
+    "demo": {
+      "id": "atrium_ring",
+      "name": "Atrium Ring",
+      "description": "Three corridor bands compete between a narrow center cut and two wider ring detours.",
+      "examples": [
+        {
+          "label": "Block Center Cut",
+          "command": "block center cut door"
+        },
+        {
+          "label": "Slow North Ring",
+          "command": "slow north ring door"
+        },
+        {
+          "label": "Spawn West",
+          "command": "spawn 4 room_mid"
+        },
+        {
+          "label": "Reset",
+          "command": "reset"
+        }
+      ],
+      "seedPlan": [
+        {
+          "nodeId": "room_nw",
+          "count": 6
+        },
+        {
+          "nodeId": "room_mid",
+          "count": 6
+        },
+        {
+          "nodeId": "room_sw",
+          "count": 6
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "id": "room_nw",
+      "label": "Northwest Room",
+      "aliases": [
+        "room_nw",
+        "room nw",
+        "Northwest Room",
+        "northwest room",
+        "nw room",
+        "NW房间"
+      ],
+      "type": "ROOM",
+      "capacity": 9,
+      "boundary": [
+        [
+          40,
+          60
+        ],
+        [
+          160,
+          60
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          40,
+          160
+        ]
+      ],
+      "pos": [
+        100,
+        110
+      ]
+    },
+    {
+      "id": "room_mid",
+      "label": "Midwest Room",
+      "aliases": [
+        "room_mid",
+        "room mid",
+        "Midwest Room",
+        "midwest room",
+        "mid room",
+        "MID房间"
+      ],
+      "type": "ROOM",
+      "capacity": 9,
+      "boundary": [
+        [
+          40,
+          230
+        ],
+        [
+          160,
+          230
+        ],
+        [
+          160,
+          330
+        ],
+        [
+          40,
+          330
+        ]
+      ],
+      "pos": [
+        100,
+        280
+      ]
+    },
+    {
+      "id": "room_sw",
+      "label": "Southwest Room",
+      "aliases": [
+        "room_sw",
+        "room sw",
+        "Southwest Room",
+        "southwest room",
+        "sw room",
+        "SW房间"
+      ],
+      "type": "ROOM",
+      "capacity": 9,
+      "boundary": [
+        [
+          40,
+          400
+        ],
+        [
+          160,
+          400
+        ],
+        [
+          160,
+          500
+        ],
+        [
+          40,
+          500
+        ]
+      ],
+      "pos": [
+        100,
+        450
+      ]
+    },
+    {
+      "id": "west_lobby",
+      "label": "West Lobby",
+      "aliases": [
+        "west_lobby",
+        "west lobby",
+        "West Lobby",
+        "hallway",
+        "corridor",
+        "走廊",
+        "west hall"
+      ],
+      "type": "HALLWAY",
+      "capacity": 28,
+      "boundary": [
+        [
+          160,
+          110
+        ],
+        [
+          270,
+          110
+        ],
+        [
+          270,
+          470
+        ],
+        [
+          160,
+          470
+        ]
+      ],
+      "pos": [
+        215,
+        290
+      ]
+    },
+    {
+      "id": "north_ring",
+      "label": "North Ring",
+      "aliases": [
+        "north_ring",
+        "north ring",
+        "North Ring",
+        "hallway",
+        "corridor",
+        "走廊",
+        "upper ring"
+      ],
+      "type": "HALLWAY",
+      "capacity": 12,
+      "boundary": [
+        [
+          270,
+          60
+        ],
+        [
+          400,
+          60
+        ],
+        [
+          400,
+          190
+        ],
+        [
+          270,
+          190
+        ]
+      ],
+      "pos": [
+        335,
+        125
+      ]
+    },
+    {
+      "id": "center_cut",
+      "label": "Center Cut",
+      "aliases": [
+        "center_cut",
+        "center cut",
+        "Center Cut",
+        "hallway",
+        "corridor",
+        "走廊",
+        "short cut"
+      ],
+      "type": "HALLWAY",
+      "capacity": 9,
+      "boundary": [
+        [
+          270,
+          230
+        ],
+        [
+          400,
+          230
+        ],
+        [
+          400,
+          330
+        ],
+        [
+          270,
+          330
+        ]
+      ],
+      "pos": [
+        335,
+        280
+      ]
+    },
+    {
+      "id": "south_ring",
+      "label": "South Ring",
+      "aliases": [
+        "south_ring",
+        "south ring",
+        "South Ring",
+        "hallway",
+        "corridor",
+        "走廊",
+        "lower ring"
+      ],
+      "type": "HALLWAY",
+      "capacity": 12,
+      "boundary": [
+        [
+          270,
+          390
+        ],
+        [
+          400,
+          390
+        ],
+        [
+          400,
+          520
+        ],
+        [
+          270,
+          520
+        ]
+      ],
+      "pos": [
+        335,
+        455
+      ]
+    },
+    {
+      "id": "east_spine",
+      "label": "East Spine",
+      "aliases": [
+        "east_spine",
+        "east spine",
+        "East Spine",
+        "hallway",
+        "corridor",
+        "走廊",
+        "east hall"
+      ],
+      "type": "HALLWAY",
+      "capacity": 29,
+      "boundary": [
+        [
+          400,
+          120
+        ],
+        [
+          520,
+          120
+        ],
+        [
+          520,
+          460
+        ],
+        [
+          400,
+          460
+        ]
+      ],
+      "pos": [
+        460,
+        290
+      ]
+    },
+    {
+      "id": "exit_buffer",
+      "label": "Exit Buffer",
+      "aliases": [
+        "exit_buffer",
+        "exit buffer",
+        "Exit Buffer",
+        "exit",
+        "出口",
+        "疏散点",
+        "buffer hall"
+      ],
+      "type": "EXIT",
+      "capacity": 9,
+      "boundary": [
+        [
+          520,
+          220
+        ],
+        [
+          610,
+          220
+        ],
+        [
+          610,
+          360
+        ],
+        [
+          520,
+          360
+        ]
+      ],
+      "pos": [
+        565,
+        290
+      ]
+    },
+    {
+      "id": "exit_east",
+      "label": "Evacuation Point",
+      "aliases": [
+        "exit_east",
+        "exit east",
+        "Evacuation Point",
+        "evacuation point",
+        "exit",
+        "出口",
+        "疏散点"
+      ],
+      "type": "EXIT",
+      "capacity": 11,
+      "boundary": [
+        [
+          610,
+          220
+        ],
+        [
+          720,
+          220
+        ],
+        [
+          720,
+          360
+        ],
+        [
+          610,
+          360
+        ]
+      ],
+      "pos": [
+        665,
+        290
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_nw_west",
+      "label": "Northwest Door",
+      "aliases": [
+        "edge_nw_west",
+        "edge nw west",
+        "Northwest Door",
+        "northwest door",
+        "door west",
+        "WEST房门",
+        "nw door"
+      ],
+      "source": "room_nw",
+      "target": "west_lobby",
+      "base_weight": 213.6,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 25,
+      "portal_pos": [
+        160,
+        122.5
+      ],
+      "door_points": [
+        [
+          160,
+          110
+        ],
+        [
+          160,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "edge_mid_west",
+      "label": "Midwest Door",
+      "aliases": [
+        "edge_mid_west",
+        "edge mid west",
+        "Midwest Door",
+        "midwest door",
+        "door west",
+        "WEST房门",
+        "mid door"
+      ],
+      "source": "room_mid",
+      "target": "west_lobby",
+      "base_weight": 115.43,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 40,
+      "portal_pos": [
+        160,
+        280
+      ],
+      "door_points": [
+        [
+          160,
+          260
+        ],
+        [
+          160,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "edge_sw_west",
+      "label": "Southwest Door",
+      "aliases": [
+        "edge_sw_west",
+        "edge sw west",
+        "Southwest Door",
+        "southwest door",
+        "door west",
+        "WEST房门",
+        "sw door"
+      ],
+      "source": "room_sw",
+      "target": "west_lobby",
+      "base_weight": 197.04,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        160,
+        447.5
+      ],
+      "door_points": [
+        [
+          160,
+          430
+        ],
+        [
+          160,
+          465
+        ]
+      ]
+    },
+    {
+      "id": "edge_west_north",
+      "label": "North Ring Door",
+      "aliases": [
+        "edge_west_north",
+        "edge west north",
+        "North Ring Door",
+        "north ring door",
+        "door north",
+        "NORTH房门",
+        "upper ring door"
+      ],
+      "source": "west_lobby",
+      "target": "north_ring",
+      "base_weight": 204.02,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        270,
+        152.5
+      ],
+      "door_points": [
+        [
+          270,
+          135
+        ],
+        [
+          270,
+          170
+        ]
+      ]
+    },
+    {
+      "id": "edge_west_center",
+      "label": "Center Cut Door",
+      "aliases": [
+        "edge_west_center",
+        "edge west center",
+        "Center Cut Door",
+        "center cut door",
+        "door center",
+        "CENTER房门",
+        "short cut door"
+      ],
+      "source": "west_lobby",
+      "target": "center_cut",
+      "base_weight": 120.42,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 15,
+      "portal_pos": [
+        270,
+        272.5
+      ],
+      "door_points": [
+        [
+          270,
+          265
+        ],
+        [
+          270,
+          280
+        ]
+      ]
+    },
+    {
+      "id": "edge_west_south",
+      "label": "South Ring Door",
+      "aliases": [
+        "edge_west_south",
+        "edge west south",
+        "South Ring Door",
+        "south ring door",
+        "door south",
+        "SOUTH房门",
+        "lower ring door"
+      ],
+      "source": "west_lobby",
+      "target": "south_ring",
+      "base_weight": 204.02,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        270,
+        442.5
+      ],
+      "door_points": [
+        [
+          270,
+          425
+        ],
+        [
+          270,
+          460
+        ]
+      ]
+    },
+    {
+      "id": "edge_north_east",
+      "label": "North East Door",
+      "aliases": [
+        "edge_north_east",
+        "edge north east",
+        "North East Door",
+        "north east door",
+        "door east",
+        "EAST房门"
+      ],
+      "source": "north_ring",
+      "target": "east_spine",
+      "base_weight": 207,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        400,
+        152.5
+      ],
+      "door_points": [
+        [
+          400,
+          135
+        ],
+        [
+          400,
+          170
+        ]
+      ]
+    },
+    {
+      "id": "edge_center_east",
+      "label": "Center East Door",
+      "aliases": [
+        "edge_center_east",
+        "edge center east",
+        "Center East Door",
+        "center east door",
+        "door east",
+        "EAST房门"
+      ],
+      "source": "center_cut",
+      "target": "east_spine",
+      "base_weight": 125.4,
+      "capacity": 1,
+      "status": "NORMAL",
+      "width": 20,
+      "portal_pos": [
+        400,
+        270
+      ],
+      "door_points": [
+        [
+          400,
+          260
+        ],
+        [
+          400,
+          280
+        ]
+      ]
+    },
+    {
+      "id": "edge_south_east",
+      "label": "South East Door",
+      "aliases": [
+        "edge_south_east",
+        "edge south east",
+        "South East Door",
+        "south east door",
+        "door east",
+        "EAST房门"
+      ],
+      "source": "south_ring",
+      "target": "east_spine",
+      "base_weight": 207,
+      "capacity": 2,
+      "status": "NORMAL",
+      "width": 35,
+      "portal_pos": [
+        400,
+        442.5
+      ],
+      "door_points": [
+        [
+          400,
+          425
+        ],
+        [
+          400,
+          460
+        ]
+      ]
+    },
+    {
+      "id": "edge_spine_buffer",
+      "label": "Buffer Door",
+      "aliases": [
+        "edge_spine_buffer",
+        "edge spine buffer",
+        "Buffer Door",
+        "buffer door",
+        "door buffer",
+        "BUFFER房门"
+      ],
+      "source": "east_spine",
+      "target": "exit_buffer",
+      "base_weight": 105,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        520,
+        290
+      ],
+      "door_points": [
+        [
+          520,
+          260
+        ],
+        [
+          520,
+          320
+        ]
+      ]
+    },
+    {
+      "id": "edge_buffer_exit",
+      "label": "Exit Door",
+      "aliases": [
+        "edge_buffer_exit",
+        "edge buffer exit",
+        "Exit Door",
+        "exit door",
+        "door exit",
+        "EXIT房门"
+      ],
+      "source": "exit_buffer",
+      "target": "exit_east",
+      "base_weight": 100,
+      "capacity": 3,
+      "status": "NORMAL",
+      "width": 60,
+      "portal_pos": [
+        610,
+        290
+      ],
+      "door_points": [
+        [
+          610,
+          260
+        ],
+        [
+          610,
+          320
+        ]
+      ]
+    }
+  ]
+}
